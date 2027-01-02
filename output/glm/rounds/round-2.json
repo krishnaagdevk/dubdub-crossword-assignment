@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-26",
+  "grid": [
+    "HEIST####",
+    "##R####G#",
+    "CEASEFIRE",
+    "A#O##L#U#",
+    "S#L#MOYES",
+    "P#A##U#V#",
+    "I####N###",
+    "A####C###",
+    "N#OATES##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "HEIST",
+      "clue": "Italy's biggest wine robbery, unsolved two months on",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+        "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "IRAOLA",
+      "clue": "Was left fuming over the injury-stoppage rule after Hull's equaliser",
+      "topic": "sports",
+      "source": {
+        "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
+        "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "GRUEV",
+      "clue": "Farke was heartbroken for Ilia after his howler on his first start since March",
+      "topic": "sports",
+      "source": {
+        "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+        "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CEASEFIRE",
+      "clue": "48-hour Christmas truce that ended hours before missiles hit",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+        "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "CASPIAN",
+      "clue": "He defeats John by destabilising him with condescension in the festive whodunnit",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "FLOUNCE",
+      "clue": "Huffy departure that topped a 2026 alternative politics gong list",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "MOYES",
+      "clue": "His 600th game in charge of Everton ended in a damaging defeat",
+      "topic": "sports",
+      "source": {
+        "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+        "url": "https://www.theguardian.com/football/2026/dec/26/everton-sunderland-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "OATES",
+      "clue": "He claimed the song's title came from a topless girl's gorgeous eyes on a beach",
+      "topic": "entertainment",
+      "source": {
+        "title": "Iva Davies from Icehouse: ‘It was extraordinary after 30-odd years to meet Robert from Poland!’",
+        "url": "https://www.theguardian.com/culture/2026/dec/27/iva-davies-from-icehouse-meets-fan-robert-from-poland",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MOYES"
+        },
+        {
+          "word": "3D",
+          "guess": "GRUEV"
+        },
+        {
+          "word": "2D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "5D",
+          "guess": "FLOUNCE"
+        },
+        {
+          "word": "4A",
+          "guess": "CEASEFIRE"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MOYES"
+        },
+        {
+          "word": "7A",
+          "guess": "OATES"
+        },
+        {
+          "word": "4D",
+          "guess": "CASPIAN"
+        },
+        {
+          "word": "5D",
+          "guess": "FLOUNCE"
+        },
+        {
+          "word": "4A",
+          "guess": "CEASEFIRE"
+        },
+        {
+          "word": "2D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "3D",
+          "guess": "GRUEV"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "MOYES"
+        },
+        {
+          "word": "5D",
+          "guess": "FLOUNCE"
+        },
+        {
+          "word": "4A",
+          "guess": "CEASEFIRE"
+        },
+        {
+          "word": "2D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "3D",
+          "guess": "GRUEV"
+        },
+        {
+          "word": "1A",
+          "guess": "TIGNE"
+        },
+        {
+          "word": "4D",
+          "guess": "CHARLES"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

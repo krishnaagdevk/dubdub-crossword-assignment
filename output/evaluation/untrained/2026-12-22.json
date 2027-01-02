@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "###S#####",
+    "EDGELORDS",
+    "#I#W####H",
+    "DATA##L#I",
+    "#R#G##Y#E",
+    "LIVERPOOL",
+    "#S####N#D",
+    "#TRAIN###",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "SEWAGE",
+      "clue": "Untreated waste illegally pumped into rivers and seas by utilities.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+        "url": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "EDGELORDS",
+      "clue": "Provocative figures dominating a festive British chart race.",
+      "topic": "entertainment",
+      "source": {
+        "title": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
+        "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "DIARIST",
+      "clue": "Journal-keeping teenager played by Oliver Savell on screen.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Oliver Savell is fantastic as teenage diarist Adrian Mole ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SHIELD",
+      "clue": "NWSL trophy won by Gotham FC during the US season.",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "DATA",
+      "clue": "Information concerning people's personal details stolen by hackers.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "LYON",
+      "clue": "Veteran Australian spinner omitted from the Boxing Day Test squad.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "LIVERPOOL",
+      "clue": "Merseyside football club that recently defeated Tottenham 2-1.",
+      "topic": "sports",
+      "source": {
+        "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+        "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "TRAIN",
+      "clue": "Locomotive setting for an inappropriate hand-holding observation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "No evidence UUP was aware of Jeffrey Donaldson’s child sexual abuse, internal investigation finds",
+        "url": "https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "SHIELD"
+        },
+        {
+          "word": "2A",
+          "guess": "EDGELORDS"
+        },
+        {
+          "word": "6D",
+          "guess": "LYON"
+        },
+        {
+          "word": "1D",
+          "guess": "SEWAGE"
+        },
+        {
+          "word": "5A",
+          "guess": "DATA"
+        },
+        {
+          "word": "7A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "3D",
+          "guess": "DIARIES"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "LYON"
+        },
+        {
+          "word": "2A",
+          "guess": "EDGELORDS"
+        },
+        {
+          "word": "3D",
+          "guess": "DIARIST"
+        },
+        {
+          "word": "5A",
+          "guess": "DATA"
+        },
+        {
+          "word": "1D",
+          "guess": "SEWAGE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "TRAIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "DIARIST"
+        },
+        {
+          "word": "6D",
+          "guess": "LYON"
+        },
+        {
+          "word": "1D",
+          "guess": "SEWAGE"
+        },
+        {
+          "word": "5A",
+          "guess": "DATA"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAIN"
+        },
+        {
+          "word": "2A",
+          "guess": "EDGELORDS"
+        },
+        {
+          "word": "7A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

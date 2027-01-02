@@ -1,0 +1,10 @@
+.env
+__pycache__/
+.venv/
+data/
+.claude/
+INTERVIEW.md
+HANDOFF.md
+.playwright-mcp/
+*.pdf
+submission/

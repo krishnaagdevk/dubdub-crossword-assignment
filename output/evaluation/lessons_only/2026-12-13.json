@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "lessons_only-2026-12-13",
+  "news_date": "2026-12-13",
+  "grid": [
+    "DENCH####",
+    "####E#L#J",
+    "CAPALDI#O",
+    "#R##M#S#S",
+    "#T##A#N#H",
+    "NETANYAHU",
+    "#T##D#R#A",
+    "KANE##D##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "DENCH",
+      "clue": "Actress who finds comfort in a garden living memorial dedicated to lost friends.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s an invitation to pleasure’: Sam Green on his live documentary Trees",
+        "url": "https://www.theguardian.com/film/2026/dec/13/sam-green-on-his-live-documentary-trees",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "HELMAND",
+      "clue": "Southern region from whose night reviews 10,000 photographs were obtained for an inquiry.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Public inquiry orders new analysis of graphic images of Afghans killed in SAS raids",
+        "url": "https://www.theguardian.com/world/2026/dec/13/public-inquiry-orders-analysis-images-of-afghans-killed-in-sas-raids",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "LISNARD",
+      "clue": "Conservative mayor of Cannes who held his first big presidential election rally in Lyon.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+        "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "JOSHUA",
+      "clue": "Heavyweight boxer who dedicated his victory over Tyson Fury to fallen friends.",
+      "topic": "sports",
+      "source": {
+        "title": "‘My brothers’: Emotional Joshua honours late friends with victory over Fury",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-honours-late-friends-victory-over-tyson-fury-boxing",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CAPALDI",
+      "clue": "Scottish singer who headlined the TRNSMT festival this summer.",
+      "topic": "entertainment",
+      "source": {
+        "title": "What does the collapse of TRNSMT tell us about the state of the UK’s music festivals?",
+        "url": "https://www.theguardian.com/music/2026/dec/13/what-does-the-collapse-of-trnsmt-tell-us-about-the-state-of-the-uks-music-festivals",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ARTETA",
+      "clue": "Arsenal manager who praised his players after a 4-1 win against Bournemouth.",
+      "topic": "sports",
+      "source": {
+        "title": "Arteta praises Arsenal players for ‘taking ownership’ of form in Bournemouth victory",
+        "url": "https://www.theguardian.com/football/2026/dec/13/mikel-arteta-martin-odegaard-arsenal-bournemouth-premier-league",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "NETANYAHU",
+      "clue": "Israeli leader replaced late on Thursday who applauded a violent anti-government protest crowd.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest ",
+        "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "KANE",
+      "clue": "Striker who won the 2026 BBC Sports Personality of the Year award.",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Kane named BBC Sports Personality of the Year 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/harry-kane-named-bbc-sports-personality-of-the-year-2026-spoty",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "KANE"
+        },
+        {
+          "word": "6D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "4D",
+          "guess": "JOSHUA"
+        },
+        {
+          "word": "7A",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "3D",
+          "guess": "LISNARD"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "HELMAND"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "KANE"
+        },
+        {
+          "word": "1A",
+          "guess": "DENCH"
+        },
+        {
+          "word": "4D",
+          "guess": "JOSHUA"
+        },
+        {
+          "word": "6D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "7A",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "5A",
+          "guess": "CAPALDI"
+        },
+        {
+          "word": "2D",
+          "guess": "HELMAND"
+        },
+        {
+          "word": "3D",
+          "guess": "LISNARD"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "KANE"
+        },
+        {
+          "word": "4D",
+          "guess": "JOSHUA"
+        },
+        {
+          "word": "6D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "7A",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "2D",
+          "guess": "HELMAND"
+        },
+        {
+          "word": "3D",
+          "guess": "LISNARD"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "GOTHAM##G",
+    "####L###U",
+    "FERRY#W#A",
+    "####S#A#N",
+    "#FALSETTO",
+    "####O#K##",
+    "INFANTINO",
+    "######N##",
+    "#BLASTS##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GOTHAM",
+      "clue": "NWSL club that signed Sam Kerr in June.",
+      "topic": "sports",
+      "source": {
+        "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ALYSSON",
+      "clue": "Aston Villa player who scored a ruthless double against Chelsea.",
+      "topic": "sports",
+      "source": {
+        "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GUANO",
+      "clue": "Seabird waste compared to the cultural impact of early Angry Birds",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Angry Birds Movie 3 review – phone game spinoff runs out of gas as it birdsplains climate crisis",
+        "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "FERRY",
+      "clue": "A boat used to transport passengers across a strait in Crimea.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+        "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "WATKINS",
+      "clue": "Striker who ruled out a January return to the Premier League.",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+        "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "FALSETTO",
+      "clue": "High vocal range used in astonishing lines by the Four Seasons",
+      "topic": "entertainment",
+      "source": {
+        "title": "Frankie Valli, Four Seasons frontman and the inspiration behind Jersey Boys, dies aged 92",
+        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "INFANTINO",
+      "clue": "Fifa president who pledged funds to a Board of Peace.",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
+        "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "BLASTS",
+      "clue": "Catastrophic explosions that occurred at a TNT plant in Serbia.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+        "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GOTHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "2D",
+          "guess": "ALYSSON"
+        },
+        {
+          "word": "5D",
+          "guess": "WATKINS"
+        },
+        {
+          "word": "4A",
+          "guess": "FERRY"
+        },
+        {
+          "word": "6A",
+          "guess": "FALSETTO"
+        },
+        {
+          "word": "8A",
+          "guess": "BLASTS"
+        },
+        {
+          "word": "3D",
+          "guess": "GUANO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GUANO"
+        },
+        {
+          "word": "6A",
+          "guess": "FALSETTO"
+        },
+        {
+          "word": "5D",
+          "guess": "WATKINS"
+        },
+        {
+          "word": "7A",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "1A",
+          "guess": "GOTHAM"
+        },
+        {
+          "word": "8A",
+          "guess": "BLASTS"
+        },
+        {
+          "word": "4A",
+          "guess": "FERRY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "FERRY"
+        },
+        {
+          "word": "1A",
+          "guess": "GOTHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "5D",
+          "guess": "WATKINS"
+        },
+        {
+          "word": "8A",
+          "guess": "BLASTS"
+        },
+        {
+          "word": "6A",
+          "guess": "FALSETTO"
+        },
+        {
+          "word": "3D",
+          "guess": "GUANO"
+        },
+        {
+          "word": "2D",
+          "guess": "ALYSSON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

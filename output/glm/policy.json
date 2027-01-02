@@ -1,0 +1,59 @@
+{
+  "stats": {
+    "sports_fan/other/closed": [
+      3.5616000000000003,
+      10.5472
+    ],
+    "sports_fan/other/open": [
+      6.460800000000001,
+      6.460800000000001
+    ],
+    "sports_fan/own/open": [
+      4.6928,
+      4.6928
+    ],
+    "entertainment_fan/own/closed": [
+      5.6736,
+      5.6736
+    ],
+    "entertainment_fan/other/open": [
+      9.104000000000003,
+      9.104000000000003
+    ],
+    "entertainment_fan/own/open": [
+      2.0496000000000003,
+      2.0496000000000003
+    ],
+    "entertainment_fan/other/closed": [
+      5.3136,
+      10.0656
+    ],
+    "current_affairs_fan/other/closed": [
+      5.192,
+      10.8656
+    ],
+    "current_affairs_fan/own/open": [
+      4.411200000000001,
+      4.411200000000001
+    ],
+    "current_affairs_fan/other/open": [
+      6.742400000000001,
+      6.742400000000001
+    ],
+    "current_affairs_fan/own/closed": [
+      4.361600000000001,
+      4.8736
+    ],
+    "sports_fan/own/closed": [
+      4.192,
+      5.192
+    ]
+  },
+  "lessons": [
+    "A closed clue that names one specific, checkable detail (a person's role plus a date/venue) worked perfectly: only the article reader got it, and no one guessed wildly — keep this pattern.",
+    "Avoid answers that are household names (countries, leagues, big teams): even a precise clue is solvable by general knowledge, not headlines, so it can't be 'closed'.",
+    "For open clues, anchor on a distinctive detail from the headline (an unusual number, place or pairing) so only headline readers recognise it — not something inferable from the clue alone.",
+    "Drop generic fill-in-the-blank clues (city + team, coach's name): they're solvable by any sports follower with no article at all.",
+    "Never use ordinary vocabulary words as closed answers: a common noun like a 'huffy departure' word can be deduced from the clue's own phrasing, so non-readers solve it — closed answers must be proper names or niche terms from the article body."
+  ]
+}

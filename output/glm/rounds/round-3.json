@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-27",
+  "grid": [
+    "E########",
+    "I#DUNNE#E",
+    "S#U###Z#U",
+    "EUROCLEAR",
+    "N#G#####O",
+    "KHAWAJA#S",
+    "O#######T",
+    "T###PLAZA",
+    "########R"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "EISENKOT",
+      "clue": "Israel's new PM pledging firm action after violent Tel Aviv protests",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Eisenkot promises ‘firm action’ after more violent protests by Netanyahu supporters",
+        "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "DUNNE",
+      "clue": "Former LSU gymnast who announced her engagement to Paul Skenes",
+      "topic": "sports",
+      "source": {
+        "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "DURGA",
+      "clue": "Hindu goddess whose depiction in a King fight scene sparked protests",
+      "topic": "entertainment",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "EZE",
+      "clue": "Arsenal substitute who conceded the free-kick that led to Palace's equaliser",
+      "topic": "sports",
+      "source": {
+        "title": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+        "url": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "EUROSTAR",
+      "clue": "It joined Ryanair and Premier Inn on the hackers' hit list",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+        "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "EUROCLEAR",
+      "clue": "Brussels depository holding most frozen Russian assets",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+        "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "KHAWAJA",
+      "clue": "Australian batter whose book reignited the sandpapergate inferno",
+      "topic": "sports",
+      "source": {
+        "title": "From sandpapergate to the Sydney Swans saga: 2026 was the year of the sporting scandal",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/from-sandpapergate-to-sydney-swans-saga-year-of-australia-sporting-scandal-ntwnfb",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "PLAZA",
+      "clue": "Parks and Recreation star behind a disappointing cartoon about a cat",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "DUNNE"
+        },
+        {
+          "word": "3D",
+          "guess": "EZE"
+        },
+        {
+          "word": "6A",
+          "guess": "KHAWAJA"
+        },
+        {
+          "word": "1D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "5A",
+          "guess": "EUROCLEAR"
+        },
+        {
+          "word": "2D",
+          "guess": "DURGA"
+        },
+        {
+          "word": "7A",
+          "guess": "KROLL"
+        },
+        {
+          "word": "4D",
+          "guess": "EUROSTAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DURGA"
+        },
+        {
+          "word": "2A",
+          "guess": "DUNNE"
+        },
+        {
+          "word": "7A",
+          "guess": "PLAZA"
+        },
+        {
+          "word": "5A",
+          "guess": "EUROCLEAR"
+        },
+        {
+          "word": "3D",
+          "guess": "EZE"
+        },
+        {
+          "word": "6A",
+          "guess": "KHAWAJA"
+        },
+        {
+          "word": "1D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "4D",
+          "guess": "CARPHONE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "DUNNE"
+        },
+        {
+          "word": "5A",
+          "guess": "EUROCLEAR"
+        },
+        {
+          "word": "2D",
+          "guess": "DURGA"
+        },
+        {
+          "word": "4D",
+          "guess": "EUROSTAR"
+        },
+        {
+          "word": "1D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "6A",
+          "guess": "KHAWAJA"
+        },
+        {
+          "word": "3D",
+          "guess": "EZE"
+        },
+        {
+          "word": "7A",
+          "guess": "RETTA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

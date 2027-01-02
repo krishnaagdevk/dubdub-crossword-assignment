@@ -1,0 +1,130 @@
+{
+  "days": [
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22"
+  ],
+  "numbers_only": {
+    "on_target": 14,
+    "of": 30,
+    "mean_outside_band": 0.7,
+    "mean_solved": 6.5,
+    "scores": [
+      {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 8
+      },
+      {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 8
+      },
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      {
+        "sports_fan": 8,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      {
+        "sports_fan": 8,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      {
+        "sports_fan": 8,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      }
+    ]
+  },
+  "lessons_only": {
+    "on_target": 7,
+    "of": 30,
+    "mean_outside_band": 1.1,
+    "mean_solved": 7.07,
+    "scores": [
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 6
+      },
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      {
+        "sports_fan": 8,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 8
+      },
+      {
+        "sports_fan": 8,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 8
+      },
+      {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 8
+      },
+      {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 7
+      },
+      {
+        "sports_fan": 7,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      {
+        "sports_fan": 8,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      }
+    ]
+  }
+}

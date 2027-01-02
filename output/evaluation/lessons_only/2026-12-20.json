@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "lessons_only-2026-12-20",
+  "news_date": "2026-12-20",
+  "grid": [
+    "#KITAGAWA",
+    "###E####L",
+    "#G#S#L##L",
+    "RATCLIFFE",
+    "#T#O#T##G",
+    "#W###T##R",
+    "#ANGELS#I",
+    "#####E###",
+    "##STARMER"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "KITAGAWA",
+      "clue": "Everton defender discharged from hospital after sustaining a neck injury scare in the WSL.",
+      "topic": "sports",
+      "source": {
+        "title": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
+        "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "TESCO",
+      "clue": "Supermarket chain stating it holds customer purchase data for up to seven years.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How long can organisations keep your data, and should you be concerned? ",
+        "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ALLEGRI",
+      "clue": "Italian football manager facing pressure after a Napoli draw in Serie A.",
+      "topic": "sports",
+      "source": {
+        "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+        "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "GATWA",
+      "clue": "Actor surname who stars as both Peter Pan and Captain Hook in a radio drama.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Macaulay Culkin on the decks! Bob Mortimer’s Shipping Forecast! Your guide to the greatest Christmas radio",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/macaulay-culkin-on-the-decks-bob-mortimers-shipping-forecast-your-guide-to-the-greatest-christmas-radio",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "LITTLER",
+      "clue": "Young darting star whose opening match at the PDC world championship drew all eyes.",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves produces electric comeback to steal Luke Littler’s thunder",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/beau-greaves-gabriel-clemens-luke-littler-pdc-world-championship-darts",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "RATCLIFFE",
+      "clue": "Minority co-owner of Manchester United who watched from the stands at the Emirates.",
+      "topic": "sports",
+      "source": {
+        "title": "‘It won’t happen to Manchester United’: Fernandes confident drop can be avoided",
+        "url": "https://www.theguardian.com/football/2026/dec/20/manchester-united-bruno-fernandes-mauricio-pochettino-arsenal-premier-league",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ANGELS",
+      "clue": "Heavenly beings that supposedly get their wings whenever a bell rings.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
+        "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "STARMER",
+      "clue": "Keir ____ sacked Olly Robbins over the handling of a high-profile security vetting.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What happened next: the Peter Mandelson vetting scandal – and the downfall of Keir Starmer",
+        "url": "https://www.theguardian.com/politics/2026/dec/20/what-happened-next-peter-mandelson-vetting-scandal-downfall-keir-starmer",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "RATCLIFFE"
+        },
+        {
+          "word": "1A",
+          "guess": "KITAGAWA"
+        },
+        {
+          "word": "3D",
+          "guess": "ALLEGRI"
+        },
+        {
+          "word": "5D",
+          "guess": "LITTLER"
+        },
+        {
+          "word": "7A",
+          "guess": "ANGELS"
+        },
+        {
+          "word": "8A",
+          "guess": "STARMER"
+        },
+        {
+          "word": "2D",
+          "guess": "TESCO"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KITAGAWA"
+        },
+        {
+          "word": "3D",
+          "guess": "ALLEGRI"
+        },
+        {
+          "word": "4D",
+          "guess": "GATWA"
+        },
+        {
+          "word": "7A",
+          "guess": "ANGELS"
+        },
+        {
+          "word": "6A",
+          "guess": "RATCLIFFE"
+        },
+        {
+          "word": "5D",
+          "guess": "LITTLER"
+        },
+        {
+          "word": "8A",
+          "guess": "STARMER"
+        },
+        {
+          "word": "2D",
+          "guess": "TESCO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "STARMER"
+        },
+        {
+          "word": "2D",
+          "guess": "TESCO"
+        },
+        {
+          "word": "1A",
+          "guess": "KITAGAWA"
+        },
+        {
+          "word": "3D",
+          "guess": "ALLEGRI"
+        },
+        {
+          "word": "5D",
+          "guess": "LITTLER"
+        },
+        {
+          "word": "7A",
+          "guess": "ANGELS"
+        },
+        {
+          "word": "6A",
+          "guess": "RATCLIFFE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

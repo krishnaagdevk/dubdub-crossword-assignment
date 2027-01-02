@@ -1,0 +1,59 @@
+{
+  "stats": {
+    "sports_fan/other/open": [
+      8.470400000000001,
+      9.470400000000001
+    ],
+    "sports_fan/own/open": [
+      4.699200000000001,
+      4.699200000000001
+    ],
+    "sports_fan/own/closed": [
+      3.8736,
+      3.8736
+    ],
+    "sports_fan/other/closed": [
+      2.8496000000000006,
+      8.8496
+    ],
+    "entertainment_fan/own/open": [
+      5.908800000000001,
+      5.908800000000001
+    ],
+    "entertainment_fan/other/open": [
+      8.2608,
+      8.2608
+    ],
+    "entertainment_fan/other/closed": [
+      2.7216000000000005,
+      9.0352
+    ],
+    "current_affairs_fan/other/open": [
+      10.608000000000002,
+      10.608000000000002
+    ],
+    "current_affairs_fan/other/closed": [
+      1.5616000000000003,
+      7.561600000000001
+    ],
+    "current_affairs_fan/own/open": [
+      3.5616000000000003,
+      3.5616000000000003
+    ],
+    "current_affairs_fan/own/closed": [
+      4.361600000000001,
+      5.1616
+    ],
+    "entertainment_fan/own/closed": [
+      3.6880000000000006,
+      3.6880000000000006
+    ]
+  },
+  "lessons": [
+    "Select answers that are specific proper nouns or distinctive terms rather than ordinary, guessable dictionary words.",
+    "Anchor closed clues to exclusive story details so they cannot be solved by non-readers without accessing the full article.",
+    "Specify exact naming conventions in clues (such as distinguishing full names from surnames) to eliminate ambiguity when a wrong guess also fits the role.",
+    "Incorporate a concrete, recognizable detail from the article for closed clues to maintain appropriate difficulty.",
+    "Ensure every clue points to a single definitive answer without ambiguity, vagueness, or multiple valid fits."
+  ]
+}

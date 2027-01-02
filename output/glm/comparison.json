@@ -1,0 +1,23 @@
+{
+  "trained": {
+    "mean_outside_band": 0.889,
+    "in_band": "3/9",
+    "scores": [
+      {
+        "sports_fan": 7,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      {
+        "sports_fan": 8,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 7
+      }
+    ]
+  }
+}

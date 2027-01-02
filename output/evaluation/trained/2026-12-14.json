@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-14",
+  "news_date": "2026-12-14",
+  "grid": [
+    "#F#LEONG#",
+    "YETI#####",
+    "#R#T#M###",
+    "#R#T#A##M",
+    "#A#L#R##O",
+    "#R#E#E##N",
+    "MICROSOFT",
+    "#####C##E",
+    "SERICA###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "FERRARI",
+      "clue": "F1 team whose principal Fred Vasseur resigned following a season of driver clashes.",
+      "topic": "sports",
+      "source": {
+        "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "LEONG",
+      "clue": "Martial artist and stuntman surname known for playing numerous cinematic henchmen.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Al Leong, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
+        "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "LITTLER",
+      "clue": "Darts prodigy whose event-leading average was eclipsed by Michael Smith at Ally Pally.",
+      "topic": "sports",
+      "source": {
+        "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "YETI",
+      "clue": "Codenamed cyber-unit associated with Russia's FSB intelligence service.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "MARESCA",
+      "clue": "Manchester City manager focused on upcoming matches rather than legal appeal noise.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City lawyer David Pannick confident of winning appeal as hearing begins",
+        "url": "https://www.theguardian.com/football/2026/dec/14/manchester-city-lawyer-lord-pannick-confident-appeal-premier-league-verdict",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "MONTE",
+      "clue": "Vintage singer whose festive B-side Christmas at Our House charmed listeners.",
+      "topic": "entertainment",
+      "source": {
+        "title": "All I want for Christmas is who? Writers on the best festive songs you might not know",
+        "url": "https://www.theguardian.com/music/2026/dec/14/writers-on-the-best-christmas-songs-you-might-not-know",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MICROSOFT",
+      "clue": "Tech giant whose cloud and 365 outages hit Europe and India.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SERICA",
+      "clue": "British energy firm buying BP’s North Sea business for up to $3.6bn.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+        "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "2A",
+          "guess": "LEONG"
+        },
+        {
+          "word": "4D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "6A",
+          "guess": "MICROSOFT"
+        },
+        {
+          "word": "2D",
+          "guess": "LITTLER"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "2A",
+          "guess": "LEONG"
+        },
+        {
+          "word": "6A",
+          "guess": "MICROSOFT"
+        },
+        {
+          "word": "2D",
+          "guess": "LITTLER"
+        },
+        {
+          "word": "5D",
+          "guess": "MONTE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "6A",
+          "guess": "MICROSOFT"
+        },
+        {
+          "word": "2A",
+          "guess": "LEONG"
+        },
+        {
+          "word": "7A",
+          "guess": "SERICA"
+        },
+        {
+          "word": "3A",
+          "guess": "BEAR"
+        },
+        {
+          "word": "2D",
+          "guess": "LITTLER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

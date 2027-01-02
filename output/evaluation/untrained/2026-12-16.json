@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2026-12-16",
+  "news_date": "2026-12-16",
+  "grid": [
+    "#########",
+    "###I#####",
+    "#BUNNINGS",
+    "#I#V#####",
+    "#OLID#B#A",
+    "#P#T##O#S",
+    "LIVERPOOL",
+    "#C####K#A",
+    "##CHAOS#N"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "INVITE",
+      "clue": "Couples-night-gone-wrong comedy directed by Olivia Wilde.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best movies of 2026 in the US: No 3 – The Invite",
+        "url": "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BUNNINGS",
+      "clue": "Hardware retail chain affected by a recent cyber security breach.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+        "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "BIOPIC",
+      "clue": "Upcoming dramatic film about a political leader.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
+        "url": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "OLID",
+      "clue": "Head coach steering Manchester United through a record unbeaten run.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
+        "url": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "BOOKS",
+      "clue": "Bound volumes targeted for scanning or destruction in AI plans.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "ASLAN",
+      "clue": "Literary lion whose voice was played by Meryl Streep in a new adaptation.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LIVERPOOL",
+      "clue": "University city home to the sports lecturers who authored a report.",
+      "topic": "sports",
+      "source": {
+        "title": "Some football clubs have looked to profit from associated charities, report claims",
+        "url": "https://www.theguardian.com/football/2026/dec/16/some-football-clubs-have-looked-to-profit-from-associated-charities-report-claims",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "CHAOS",
+      "clue": "Disarray and confusion experienced behind the scenes at a store.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack",
+        "url": "https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BOOKS"
+        },
+        {
+          "word": "5D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "6A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "7A",
+          "guess": "CHAOS"
+        },
+        {
+          "word": "3A",
+          "guess": "OLID"
+        },
+        {
+          "word": "2D",
+          "guess": "BIOPIC"
+        },
+        {
+          "word": "2A",
+          "guess": "BUNNINGS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BOOKS"
+        },
+        {
+          "word": "5D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "1D",
+          "guess": "INVITE"
+        },
+        {
+          "word": "3A",
+          "guess": "OLID"
+        },
+        {
+          "word": "7A",
+          "guess": "CHAOS"
+        },
+        {
+          "word": "2D",
+          "guess": "BIOPIC"
+        },
+        {
+          "word": "2A",
+          "guess": "BUNNINGS"
+        },
+        {
+          "word": "6A",
+          "guess": "LIVERPOOL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BOOKS"
+        },
+        {
+          "word": "7A",
+          "guess": "CHAOS"
+        },
+        {
+          "word": "2A",
+          "guess": "BUNNINGS"
+        },
+        {
+          "word": "5D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "2D",
+          "guess": "BIOPIC"
+        },
+        {
+          "word": "3A",
+          "guess": "OLID"
+        },
+        {
+          "word": "6A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "1D",
+          "guess": "INVITE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

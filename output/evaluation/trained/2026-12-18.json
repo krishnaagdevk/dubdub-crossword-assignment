@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-18",
+  "news_date": "2026-12-18",
+  "grid": [
+    "######B#B",
+    "##TESLA#U",
+    "######K#R",
+    "M#C###E#N",
+    "U#M#KERCH",
+    "L#A#####A",
+    "TOTTENHAM",
+    "A########",
+    "NANDA####"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BAKER",
+      "clue": "English fast bowler Sonny who took three wickets against South Africa in a Test match.",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "BURNHAM",
+      "clue": "Prime minister proposing a new 400-member senate for the UK parliament.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
+        "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "TESLA",
+      "clue": "Electric vehicle brand where the shooter sought hiding spots from an AI chatbot.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
+        "url": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "MULTAN",
+      "clue": "Pakistani city whose cricket franchise sought a lucrative three-year deal with Harry Brook.",
+      "topic": "sports",
+      "source": {
+        "title": "ECB criticised over block on Harry Brook’s Pakistan Super League move",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/players-body-ecb-pakistan-super-league-harry-brook-affair-cricket",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "CMAT",
+      "clue": "Irish artist who collaborated on Elton John’s record-breaking festive single.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+        "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "KERCH",
+      "clue": "Railway bridge linking annexed Crimea to Russia attacked by drones.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+        "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TOTTENHAM",
+      "clue": "London football club whose Champions League final was reached without spending one pound.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "NANDA",
+      "clue": "Google DeepMind researcher who resigned with warnings over rapid AI progress.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BAKER"
+        },
+        {
+          "word": "4D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "7A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "KERCH"
+        },
+        {
+          "word": "3A",
+          "guess": "TESLA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TESLA"
+        },
+        {
+          "word": "5D",
+          "guess": "CMAT"
+        },
+        {
+          "word": "1D",
+          "guess": "BAKER"
+        },
+        {
+          "word": "6A",
+          "guess": "KERCH"
+        },
+        {
+          "word": "7A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "NANDA"
+        },
+        {
+          "word": "2D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "KERCH"
+        },
+        {
+          "word": "1D",
+          "guess": "BAKER"
+        },
+        {
+          "word": "7A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "3A",
+          "guess": "TESLA"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

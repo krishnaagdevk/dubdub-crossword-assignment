@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-17",
+  "news_date": "2026-12-17",
+  "grid": [
+    "###G#####",
+    "#GROZNY#B",
+    "###U####U",
+    "###L####S",
+    "GOLDSMITH",
+    "A#E######",
+    "BURNHAM##",
+    "L#M######",
+    "E#ARTETA#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "GOULD",
+      "clue": "ECB chief executive who defended new financial controls for professional county clubs.",
+      "topic": "sports",
+      "source": {
+        "title": "English cricket brings in financial controls to stop counties relying on Lord’s handouts",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/cricket-ecb-financial-controls-penalties-deductions",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "GROZNY",
+      "clue": "Location where FCO warned Russians might use flamethrowers and fuel-air explosives.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+        "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "BUSH",
+      "clue": "US president who learned of 2001 strikes on Iraq while talking with President Fox.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "GOLDSMITH",
+      "clue": "British concert promoter behind giant historic events such as Live Aid who died at 80.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
+        "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "GABLE",
+      "clue": "Hollywood golden age star whose son licensed his likeness for an AI microdrama.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "LERMA",
+      "clue": "Crystal Palace player humorously imagined launching a ball towards Whitehorse Meadow.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20",
+        "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "Prime minister who promised a 10-year plan including free bus travel for teens.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "ARTETA",
+      "clue": "Spaniard hoping to win back-to-back league titles for the first time since the 1930s.",
+      "topic": "sports",
+      "source": {
+        "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+        "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "4A",
+          "guess": "GOLDSMITH"
+        },
+        {
+          "word": "1D",
+          "guess": "GOULD"
+        },
+        {
+          "word": "7A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "5D",
+          "guess": "LERMA"
+        },
+        {
+          "word": "3D",
+          "guess": "BUSH"
+        },
+        {
+          "word": "6A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BUSH"
+        },
+        {
+          "word": "4A",
+          "guess": "GOLDSMITH"
+        },
+        {
+          "word": "4D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "6A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "LORDS"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "GROZNY"
+        },
+        {
+          "word": "3D",
+          "guess": "BUSH"
+        },
+        {
+          "word": "4A",
+          "guess": "GOLDSMITH"
+        },
+        {
+          "word": "6A",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "4D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "1D",
+          "guess": "GOULD"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

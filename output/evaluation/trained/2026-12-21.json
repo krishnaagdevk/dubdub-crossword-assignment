@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "ALYSSON##",
+    "Z########",
+    "OBSESSION",
+    "V####T##D",
+    "#R###A##I",
+    "SINGER##A",
+    "#Z###C##Y",
+    "#L######E",
+    "#AARDMAN#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ALYSSON",
+      "clue": "Brazilian player whose double lifted Villa into seventh place.",
+      "topic": "sports",
+      "source": {
+        "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "AZOV",
+      "clue": "Sea whose coast route is hugged by the overland path from Rostov to Crimea.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+        "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "OBSESSION",
+      "clue": "Horror film directed by Curry Barker that made Inde Navarrette famous.",
+      "topic": "entertainment",
+      "source": {
+        "title": "What happened next: how Inde Navarrette went from obscurity to Obsession – by terrifying everyone",
+        "url": "https://www.theguardian.com/film/2026/dec/21/what-happened-next-how-inde-navarrette-went-from-obscurity-to-obsession-by-terrifying-everyone",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "STARC",
+      "clue": "Australian fast bowler whose hamstring injury sparked a crisis against New Zealand.",
+      "topic": "sports",
+      "source": {
+        "title": "Matthew Hayden blames Cam Green for Mitchell Starc injury amid Australia’s mounting crisis",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-cricket-injury-crisis-matthew-hayden-blames-starc-injury-on-green",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "NDIAYE",
+      "clue": "Forward who moved to Manchester City for £60m plus add-ons from Everton.",
+      "topic": "sports",
+      "source": {
+        "title": "Tottenham agree €10m deal with Trabzonspor for sale of Richarlison ",
+        "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "RIZLA",
+      "clue": "Brand of rolling papers owned alongside cigarette names like Gauloises and Lambert & Butler.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Imperial Brands can afford to tell bidders to cough up a proper price or go away",
+        "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/21/imperial-brands-can-afford-to-tell-bidders-to-cough-up-a-proper-price-or-go-away",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SINGER",
+      "clue": "Surname of the billionaire investor behind a hard-nosed activist fund.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
+        "url": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "AARDMAN",
+      "clue": "Stop-motion animation studio celebrating its 50th anniversary with Wallace and Gromit.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: a lovely time celebrating Aardman’s wonderful characters ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/tv-tonight-a-lovely-time-celebrating-aardmans-wonderful-characters",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ALYSSON"
+        },
+        {
+          "word": "3D",
+          "guess": "STARC"
+        },
+        {
+          "word": "4D",
+          "guess": "NDIAYE"
+        },
+        {
+          "word": "2A",
+          "guess": "OBSESSION"
+        },
+        {
+          "word": "7A",
+          "guess": "AARDMAN"
+        },
+        {
+          "word": "5D",
+          "guess": "RIZLA"
+        },
+        {
+          "word": "1D",
+          "guess": "AZOV"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "OBSESSION"
+        },
+        {
+          "word": "7A",
+          "guess": "AARDMAN"
+        },
+        {
+          "word": "3D",
+          "guess": "STARC"
+        },
+        {
+          "word": "5D",
+          "guess": "RIZLA"
+        },
+        {
+          "word": "1D",
+          "guess": "AZOV"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "SINGER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "AZOV"
+        },
+        {
+          "word": "2A",
+          "guess": "OBSESSION"
+        },
+        {
+          "word": "3D",
+          "guess": "STARC"
+        },
+        {
+          "word": "5D",
+          "guess": "RIZLA"
+        },
+        {
+          "word": "6A",
+          "guess": "SINGER"
+        },
+        {
+          "word": "7A",
+          "guess": "AARDMAN"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

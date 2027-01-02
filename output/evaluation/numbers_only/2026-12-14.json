@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "numbers_only-2026-12-14",
+  "news_date": "2026-12-14",
+  "grid": [
+    "##O######",
+    "##P######",
+    "##E#DELHI",
+    "##R####O#",
+    "#MANGA#R#",
+    "#I###Z#N#",
+    "VANCOUVER",
+    "#M###R#R#",
+    "WINSLET##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "OPERA",
+      "clue": "Performing arts institution hosting a run of The Magic Flute.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Magic Flute review – the Royal Opera orchestra play beautifully for Stasevska ",
+        "url": "https://www.theguardian.com/culture/2026/dec/14/the-magic-flute-review-royal-opera-house-dalia-stasevska-david-mcvicar",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "DELHI",
+      "clue": "Indian Premier League franchise Harry Brook previously signed with.",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "HORNER",
+      "clue": "Former Red Bull team principal mooted as a potential F1 replacement.",
+      "topic": "sports",
+      "source": {
+        "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MANGA",
+      "clue": "Japanese graphic art form adapted into an elegant film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Two Seasons, Two Strangers review – pair of manga tales become an intriguing, intricate and intelligent character study",
+        "url": "https://www.theguardian.com/film/2026/dec/14/two-seasons-two-strangers-review",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "MIAMI",
+      "clue": "Florida city where the 18th G20 summit takes place starting on Monday.",
+      "topic": "current_affairs",
+      "source": {
+        "title": " Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+        "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "AZURE",
+      "clue": "Tech giant's cloud computing service that suffered outages in India.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "VANCOUVER",
+      "clue": "Canadian city hosting the final handing off of MLS Cup by Don Garber.",
+      "topic": "sports",
+      "source": {
+        "title": "Don Garber says Netflix World Cup deal encapsulates ‘disruptive’ sports media environment",
+        "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "WINSLET",
+      "clue": "Actress who plays Marigol and performs a new song in a Middle-earth film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth ",
+        "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "HORNER"
+        },
+        {
+          "word": "2A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "6A",
+          "guess": "VANCOUVER"
+        },
+        {
+          "word": "4A",
+          "guess": "MANGA"
+        },
+        {
+          "word": "5D",
+          "guess": "AZURE"
+        },
+        {
+          "word": "1D",
+          "guess": "OPERA"
+        },
+        {
+          "word": "4D",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "MANGA"
+        },
+        {
+          "word": "7A",
+          "guess": "WINSLET"
+        },
+        {
+          "word": "5D",
+          "guess": "AZURE"
+        },
+        {
+          "word": "4D",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "6A",
+          "guess": "VANCOUVER"
+        },
+        {
+          "word": "1D",
+          "guess": "OPERA"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "4A",
+          "guess": "MANGA"
+        },
+        {
+          "word": "5D",
+          "guess": "AZURE"
+        },
+        {
+          "word": "1D",
+          "guess": "OPERA"
+        },
+        {
+          "word": "6A",
+          "guess": "VANCOUVER"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "HORNER"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

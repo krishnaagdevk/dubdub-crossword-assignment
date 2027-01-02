@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-25",
+  "grid": [
+    "###J#####",
+    "#ITALY###",
+    "#R#C##N##",
+    "MACKINAC#",
+    "#O#M##T##",
+    "ALBATROSS",
+    "#A#N#A###",
+    "#####M###",
+    "#GLASSES#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "JACKMAN",
+      "clue": "Circus ringmaster on Boxing Day, Channel 4",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "ITALY",
+      "clue": "Country debating an exit tax on departing multimillionaires",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+        "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "IRAOLA",
+      "clue": "Andoni ___, Liverpool's head coach, praises Szoboszlai's versatility",
+      "topic": "sports",
+      "source": {
+        "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+        "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "NATO",
+      "clue": "Alliance vowing to strengthen eastern defences after a missile entered Finnish airspace",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MACKINAC",
+      "clue": "Great Lakes races end at ___ Island, from Port Huron and Chicago",
+      "topic": "sports",
+      "source": {
+        "title": "Vomiting and elation: the dangerous, pulse-racing thrill of Great Lakes sailing",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/dangerous-great-lakes-sailing",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ALBATROSS",
+      "clue": "Seabird whose reunion is set to Elvis Costello's She",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "RAMS",
+      "clue": "The LA ___ put their season on the line against Seattle on Christmas Day",
+      "topic": "sports",
+      "source": {
+        "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
+        "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "GLASSES",
+      "clue": "Smart specs dubbed 'perv goggles' by critics",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+        "url": "https://www.theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "4A",
+          "guess": "MACKINAC"
+        },
+        {
+          "word": "2A",
+          "guess": "ITALY"
+        },
+        {
+          "word": "3D",
+          "guess": "NATO"
+        },
+        {
+          "word": "6D",
+          "guess": "RAMS"
+        },
+        {
+          "word": "7A",
+          "guess": "GLASSES"
+        },
+        {
+          "word": "5A",
+          "guess": "ALBATROSS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "2A",
+          "guess": "ITALY"
+        },
+        {
+          "word": "3D",
+          "guess": "NATO"
+        },
+        {
+          "word": "5A",
+          "guess": "ALBATROSS"
+        },
+        {
+          "word": "6D",
+          "guess": "RAMS"
+        },
+        {
+          "word": "4A",
+          "guess": "MACKINAC"
+        },
+        {
+          "word": "1D",
+          "guess": "JACKMAN"
+        },
+        {
+          "word": "7A",
+          "guess": "GLASSES"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NATO"
+        },
+        {
+          "word": "2A",
+          "guess": "ITALY"
+        },
+        {
+          "word": "2D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "6D",
+          "guess": "RAMS"
+        },
+        {
+          "word": "4A",
+          "guess": "MACKINAC"
+        },
+        {
+          "word": "7A",
+          "guess": "GLASSES"
+        },
+        {
+          "word": "5A",
+          "guess": "ALBATROSS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

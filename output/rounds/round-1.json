@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#########",
+    "#####JAZZ",
+    "#HOPP#R##",
+    "####U#T##",
+    "##C#N#E#F",
+    "CRICKETER",
+    "##G###A#A",
+    "##A#####U",
+    "#TRAFFORD"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "JAZZ",
+      "clue": "Musical genre representing a longstanding and passionate love of Eastwood.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Clint Eastwood – a monumental figure in movie-making",
+        "url": "https://www.theguardian.com/film/2026/dec/22/clint-eastwood-a-monumental-figure-in-movie-making",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "ARTETA",
+      "clue": "Arsenal manager who noted his English forward is not yet back to full training.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "HOPP",
+      "clue": "German darts player who defeated Wessel Nijman with a hundred-plus average.",
+      "topic": "sports",
+      "source": {
+        "title": "Michael van Gerwen marches on but more seeds are sent home before Christmas",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/pdc-world-championships-van-gerwen-barry-nijman-searle-woodhouse-heta",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "PUNK",
+      "clue": "Rebellious youth asked if he feels lucky by a dirty cop.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Do I feel lucky? Well, do ya, punk?’: six of Clint Eastwood’s best action movie moments",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-best-action-movie-moments",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "CIGAR",
+      "clue": "Rolled tobacco smoke product famously chomped on screen.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The poncho. The cigar. The squint’: Steven Spielberg and Morgan Freeman lead tributes to Clint Eastwood ",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-actor-director-death-tributes-film",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "FRAUD",
+      "clue": "Crime related to parliamentary expenses for which a former aide was sentenced.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Former Labour aide sentenced for £6,000 fraud on train tickets and hotels",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CRICKETER",
+      "clue": "Sportsman turned peer who recorded zero attendance in the Lords in 2026.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "More than 80 peers attended fewer than 10% of Lords sittings this year and eight none at all",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "TRAFFORD",
+      "clue": "Goalkeeper sold to Leeds for £45m who has since excelled at Elland Road.",
+      "topic": "sports",
+      "source": {
+        "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "3A",
+          "guess": "HOPP"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAFFORD"
+        },
+        {
+          "word": "4D",
+          "guess": "PUNK"
+        },
+        {
+          "word": "5D",
+          "guess": "CIGAR"
+        },
+        {
+          "word": "6D",
+          "guess": "FRAUD"
+        },
+        {
+          "word": "1A",
+          "guess": "JAZZ"
+        },
+        {
+          "word": "7A",
+          "guess": "CRICKETER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "JAZZ"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "4D",
+          "guess": "PUNK"
+        },
+        {
+          "word": "5D",
+          "guess": "CIGAR"
+        },
+        {
+          "word": "6D",
+          "guess": "FRAUD"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAFFORD"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "CRICKETER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "6D",
+          "guess": "FRAUD"
+        },
+        {
+          "word": "8A",
+          "guess": "TRAFFORD"
+        },
+        {
+          "word": "5D",
+          "guess": "CIGAR"
+        },
+        {
+          "word": "1A",
+          "guess": "JAZZ"
+        },
+        {
+          "word": "7A",
+          "guess": "CRICKETER"
+        },
+        {
+          "word": "4D",
+          "guess": "PUNK"
+        },
+        {
+          "word": "3A",
+          "guess": "HOPP"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

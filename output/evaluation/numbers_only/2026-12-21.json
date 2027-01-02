@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "numbers_only-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "PELICAN#G",
+    "#####L##A",
+    "#C#C#Y##Z",
+    "ORCHESTRA",
+    "#I#E#S#I#",
+    "#S#F#O#V#",
+    "#I#S#N#E#",
+    "#S#####R#",
+    "##HEIRESS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "PELICAN",
+      "clue": "Large waterbird humorously compared to a politician's excuses in a sketch.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Saturday Night Live: Timothée Chalamet drops surprise F-bomb in stellar episode",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/saturday-night-live-timothee-chalamet-snl-host-episode",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ALYSSON",
+      "clue": "Player who scored a ruthless double for Aston Villa against Chelsea.",
+      "topic": "sports",
+      "source": {
+        "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "GAZA",
+      "clue": "Territory intended to host the building of 50 mini-pitches.",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
+        "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "CRISIS",
+      "clue": "Mounting trouble that has put Mitchell Starc in doubt.",
+      "topic": "sports",
+      "source": {
+        "title": "Matthew Hayden blames Cam Green for Mitchell Starc injury amid Australia’s mounting crisis",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/australia-cricket-injury-crisis-matthew-hayden-blames-starc-injury-on-green",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "CHEFS",
+      "clue": "Culinary experts featured in a countdown of the greatest television cooks.",
+      "topic": "entertainment",
+      "source": {
+        "title": "From Anthony Bourdain to Mary Berry: the seven greatest ever TV chefs",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/the-greatest-ever-tv-chefs",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ORCHESTRA",
+      "clue": "Musical ensemble at the Kyiv opera house that lost a double bass player.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+        "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "RIVERS",
+      "clue": "Natural waterways polluted by Thames Water despite public concern.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thames Water’s creditors spend more than £100k on social media ads in PR effort",
+        "url": "https://www.theguardian.com/business/2026/dec/21/thames-water-creditors-social-media-ads-pr-effort-to-avoid-temporary-nationalisation",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "HEIRESS",
+      "clue": "Wealthy female inheritor who is poisoned at a dinner table.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Impossible puzzles, love triangles and corpses in the library: Agatha Christie’s greatest mysteries … ranked!",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/impossible-puzzles-love-triangles-and-corpses-in-the-library-agatha-christies-greatest-mysteries-ranked",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "GAZA"
+        },
+        {
+          "word": "2D",
+          "guess": "ALYSSON"
+        },
+        {
+          "word": "4D",
+          "guess": "CRISIS"
+        },
+        {
+          "word": "6A",
+          "guess": "ORCHESTRA"
+        },
+        {
+          "word": "5D",
+          "guess": "CHEFS"
+        },
+        {
+          "word": "7D",
+          "guess": "RIVERS"
+        },
+        {
+          "word": "1A",
+          "guess": "PELICAN"
+        },
+        {
+          "word": "8A",
+          "guess": "HEIRESS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PELICAN"
+        },
+        {
+          "word": "4D",
+          "guess": "INJURY"
+        },
+        {
+          "word": "8A",
+          "guess": "HEIRESS"
+        },
+        {
+          "word": "5D",
+          "guess": "CHEFS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": "RIVERS"
+        },
+        {
+          "word": "6A",
+          "guess": "ORCHESTRA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CRISIS"
+        },
+        {
+          "word": "6A",
+          "guess": "ORCHESTRA"
+        },
+        {
+          "word": "7D",
+          "guess": "RIVERS"
+        },
+        {
+          "word": "5D",
+          "guess": "CHEFS"
+        },
+        {
+          "word": "8A",
+          "guess": "HEIRESS"
+        },
+        {
+          "word": "1A",
+          "guess": "GANNETS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##C######",
+    "J#LYON###",
+    "O#A###C##",
+    "LOUGHNANE",
+    "I#D###R#F",
+    "E#E##ALDI",
+    "######S#R",
+    "###MATETA",
+    "######N##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CLAUDE",
+      "clue": "AI agent that ran Instagram accounts and lured jobseekers to Russia's frontline",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI agents could be tasked with running disinformation drives, experts warn",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "JOLIE",
+      "clue": "Star of the tender third film in a trilogy about glamorous women",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Hannah Fry reveals the knotty science behind The Traitors",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/tv-tonight-hannah-fry-reveals-the-knotty-science-behind-the-traitors",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "LYON",
+      "clue": "Veteran Australia spinner discarded after a winless trans-Tasman series",
+      "topic": "sports",
+      "source": {
+        "title": "There is a sense of Australian cricket falling apart after miserable year to forget",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-cricket-analysis",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "CARLSEN",
+      "clue": "He admitted this one 'did not come easy' despite the 2.5-0.5 scoreline",
+      "topic": "sports",
+      "source": {
+        "title": "British chess prodigy Bodhana Sivanandan, 11, breaks new ground at world final",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/bodhana-sivanandan-british-chess-prodigy-world-blitz-final",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "LOUGHNANE",
+      "clue": "Jockey, 20, passed McCoy's record with a four-timer at Newcastle",
+      "topic": "sports",
+      "source": {
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "EFIRA",
+      "clue": "Actress once dubbed 'the French Cameron Diaz', up for a Golden Globe",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "ALDI",
+      "clue": "Supermarket whose festive takings flatlined despite a record 65m transactions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "MATETA",
+      "clue": "France forward scuppered by injuries two windows running",
+      "topic": "sports",
+      "source": {
+        "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+        "url": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ALDI"
+        },
+        {
+          "word": "5A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "3A",
+          "guess": "LYON"
+        },
+        {
+          "word": "4D",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "8A",
+          "guess": "MATETA"
+        },
+        {
+          "word": "6D",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "1D",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ALDI"
+        },
+        {
+          "word": "6D",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "2D",
+          "guess": "JOLIE"
+        },
+        {
+          "word": "5A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "4D",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "3A",
+          "guess": "LYON"
+        },
+        {
+          "word": "1D",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "8A",
+          "guess": "MATETA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "ALDI"
+        },
+        {
+          "word": "1D",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "5A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "6D",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "3A",
+          "guess": "LYON"
+        },
+        {
+          "word": "4D",
+          "guess": "CARLSEN"
+        },
+        {
+          "word": "8A",
+          "guess": "MATETA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

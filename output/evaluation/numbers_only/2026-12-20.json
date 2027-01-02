@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "numbers_only-2026-12-20",
+  "news_date": "2026-12-20",
+  "grid": [
+    "GOLAN####",
+    "####A####",
+    "T#G#P###D",
+    "E#R#O###A",
+    "S#E#L#W#N",
+    "CHARITIES",
+    "O#V###N#O",
+    "##E###G##",
+    "##SKIDS##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "GOLAN",
+      "clue": "Public security minister who accused Netanyahu of inciting chaos",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+        "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "NAPOLI",
+      "clue": "Italian football club that twice took the lead before drawing with Atalanta.",
+      "topic": "sports",
+      "source": {
+        "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+        "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "TESCO",
+      "clue": "Retail giant whose privacy policy details fraud investigation rules",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How long can organisations keep your data, and should you be concerned? ",
+        "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "GREAVES",
+      "clue": "Doncaster darts player who produced an electric comeback against Gabriel Clemens.",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves produces electric comeback to steal Luke Littler’s thunder",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/beau-greaves-gabriel-clemens-luke-littler-pdc-world-championship-darts",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "DANSO",
+      "clue": "Sunderland central defender who scored a stoppage-time equaliser.",
+      "topic": "sports",
+      "source": {
+        "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+        "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "WINGS",
+      "clue": "Appendages earned by angels when bells ring.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Everyone wants to believe in angels’: the making of It’s a Wonderful Life at 80",
+        "url": "https://www.theguardian.com/film/2026/dec/20/its-a-wonderful-life-making-at-80",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CHARITIES",
+      "clue": "Organizations calling to prioritise women's rights at the G20.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Charities call on ministers to prioritise women’s rights at next year’s G20",
+        "url": "https://www.theguardian.com/world/2026/dec/20/charities-call-to-prioritise-womens-rights-next-g20",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SKIDS",
+      "clue": "Slips into a state of decline or trouble.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best (and worst) new films to watch on Boxing Day in Australia ",
+        "url": "https://www.theguardian.com/film/2026/dec/21/the-best-and-worst-new-films-to-watch-on-boxing-day-in-australia",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NAPOLI"
+        },
+        {
+          "word": "4D",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "6D",
+          "guess": "WINGS"
+        },
+        {
+          "word": "7A",
+          "guess": "CHARITIES"
+        },
+        {
+          "word": "5D",
+          "guess": "DANSO"
+        },
+        {
+          "word": "8A",
+          "guess": "SINKS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "TESCO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "WINGS"
+        },
+        {
+          "word": "4D",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "7A",
+          "guess": "CHARITIES"
+        },
+        {
+          "word": "8A",
+          "guess": "SKIDS"
+        },
+        {
+          "word": "2D",
+          "guess": "NAPOLI"
+        },
+        {
+          "word": "3D",
+          "guess": "TESCO"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GOLAN"
+        },
+        {
+          "word": "6D",
+          "guess": "WINGS"
+        },
+        {
+          "word": "3D",
+          "guess": "TESCO"
+        },
+        {
+          "word": "2D",
+          "guess": "NAPOLI"
+        },
+        {
+          "word": "7A",
+          "guess": "COALITION"
+        },
+        {
+          "word": "4D",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "8A",
+          "guess": "SINKS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

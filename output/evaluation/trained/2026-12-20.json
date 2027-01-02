@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-20",
+  "news_date": "2026-12-20",
+  "grid": [
+    "###WEAVER",
+    "M####U###",
+    "O#G##S#D#",
+    "ROOT#T#A#",
+    "T#L##R#N#",
+    "I#A##A#S#",
+    "MANDELSON",
+    "E####I###",
+    "R#GREAVES"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "WEAVER",
+      "clue": "Alien actor who shared tall-schoolgirl memories with a radio presenter.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Warm, witty and wise … Lauren Laverne’s final Desert Island Discs was truly fitting",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/desert-island-discs-review-lauren-laverne-last-episode-sigourney-weaver",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "AUSTRALIA",
+      "clue": "Country where automated distribution centers known as \"dark sheds\" faced devastating attacks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Welcome to the ‘Vulnpocalypse’, where everything online – which is everything – can be maliciously remote-controlled",
+        "url": "https://www.theguardian.com/technology/commentisfree/2026/dec/21/welcome-to-the-vulnpocalypse-ai-australia-cyber-attacks",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "MORTIMER",
+      "clue": "Surname of the broadcaster who reads the Shipping Forecast on 6 Music.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Macaulay Culkin on the decks! Bob Mortimer’s Shipping Forecast! Your guide to the greatest Christmas radio",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/macaulay-culkin-on-the-decks-bob-mortimers-shipping-forecast-your-guide-to-the-greatest-christmas-radio",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "GOLAN",
+      "clue": "Cabinet minister surname who warned Netanyahu was dragging Israel toward civil war.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 43 police injured",
+        "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "DANSO",
+      "clue": "Sunderland central defender who headed a stoppage-time equaliser against Palace.",
+      "topic": "sports",
+      "source": {
+        "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
+        "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ROOT",
+      "clue": "England Test captain who called a 218-run win over South Africa 'just a start'.",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root urges England to kick on after Test triumph: ‘Our dream is lofty, it’s miles off’",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/joe-root-england-south-africa-first-test-victory-wanderers-cricket",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "MANDELSON",
+      "clue": "Peter ___, former ambassador to Washington whose vetting failure sparked a scandal.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What happened next: the Peter Mandelson vetting scandal – and the downfall of Keir Starmer",
+        "url": "https://www.theguardian.com/politics/2026/dec/20/what-happened-next-peter-mandelson-vetting-scandal-downfall-keir-starmer",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "GREAVES",
+      "clue": "Doncaster darts player who mounted a brilliant comeback against Gabriel Clemens.",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves produces electric comeback to steal Luke Littler’s thunder",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/beau-greaves-gabriel-clemens-luke-littler-pdc-world-championship-darts",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "7A",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "3D",
+          "guess": "MORTIMER"
+        },
+        {
+          "word": "5D",
+          "guess": "DANSO"
+        },
+        {
+          "word": "8A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "2D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "1A",
+          "guess": "WEAVER"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "MORTIMER"
+        },
+        {
+          "word": "1A",
+          "guess": "WEAVER"
+        },
+        {
+          "word": "7A",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "8A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "2D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "3D",
+          "guess": "MORTIMER"
+        },
+        {
+          "word": "7A",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "4D",
+          "guess": "GOLAN"
+        },
+        {
+          "word": "8A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "1A",
+          "guess": "WEAVER"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

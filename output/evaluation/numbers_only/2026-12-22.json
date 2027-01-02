@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "numbers_only-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "ADELAIDE#",
+    "###A####C",
+    "#ALBUMS#O",
+    "#L#R##T#N",
+    "PENALTIES",
+    "#X#D##L#O",
+    "#A#O##L#L",
+    "##DRONE#E",
+    "######R##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "ADELAIDE",
+      "clue": "City that witnessed an uncanny array of injuries for the tourists.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "LABRADOR",
+      "clue": "Black dog walked through a snowy village in a political ad.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK Christmas advert filmed in village church despite diocese warning against it",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CONSOLE",
+      "clue": "Gaming hardware safely stored in a mother's basement.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "ALBUMS",
+      "clue": "Music collections celebrated in a countdown of the year's best jazz.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 10 best jazz albums of 2026",
+        "url": "https://www.theguardian.com/music/2026/dec/22/the-10-best-jazz-albums-of-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ALEXA",
+      "clue": "Voice-controlled device used by Amazon to promote music.",
+      "topic": "entertainment",
+      "source": {
+        "title": "How did the Christmas No 1 race end up dominated by edgelords – and Amazon?",
+        "url": "https://www.theguardian.com/music/2026/dec/22/how-did-the-christmas-no-1-race-end-up-dominated-by-edgelords-and-amazon",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "STILLER",
+      "clue": "Ben posted a tribute calling him an iconic film actor.",
+      "topic": "entertainment",
+      "source": {
+        "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+        "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "PENALTIES",
+      "clue": "Spot-kicks that Tottenham boss refuses to simulate for.",
+      "topic": "sports",
+      "source": {
+        "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+        "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "DRONE",
+      "clue": "Unmanned aircraft at the center of an English village factory dispute.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘We know the Russian threats’: how plans for a military drone factory divided an English village",
+        "url": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "4A",
+          "guess": "ALBUMS"
+        },
+        {
+          "word": "7A",
+          "guess": "DRONE"
+        },
+        {
+          "word": "6A",
+          "guess": "PENALTIES"
+        },
+        {
+          "word": "4D",
+          "guess": "ALEXA"
+        },
+        {
+          "word": "5D",
+          "guess": "STILLER"
+        },
+        {
+          "word": "2D",
+          "guess": "LABRADOR"
+        },
+        {
+          "word": "3D",
+          "guess": "CONSOLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "3D",
+          "guess": "CONSOLE"
+        },
+        {
+          "word": "4D",
+          "guess": "ALEXA"
+        },
+        {
+          "word": "4A",
+          "guess": "ALBUMS"
+        },
+        {
+          "word": "5D",
+          "guess": "STILLER"
+        },
+        {
+          "word": "6A",
+          "guess": "PENALTIES"
+        },
+        {
+          "word": "7A",
+          "guess": "DRONE"
+        },
+        {
+          "word": "2D",
+          "guess": "LABRADOR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ALBUMS"
+        },
+        {
+          "word": "2D",
+          "guess": "LABRADOR"
+        },
+        {
+          "word": "6A",
+          "guess": "PENALTIES"
+        },
+        {
+          "word": "5D",
+          "guess": "STILLER"
+        },
+        {
+          "word": "7A",
+          "guess": "DRONE"
+        },
+        {
+          "word": "4D",
+          "guess": "ALEXA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": "CONSOLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

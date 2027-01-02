@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-15",
+  "news_date": "2026-12-15",
+  "grid": [
+    "####C####",
+    "R##WALSH#",
+    "O###T#E##",
+    "BACHARACH",
+    "Y###N#R#U",
+    "N#THIEL#G",
+    "####A#E#H",
+    "########E",
+    "WANDERERS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CATANIA",
+      "clue": "Sicilian destination for a free Christmas flight chartered by a politician.",
+      "topic": "current_affairs",
+      "source": {
+        "title": " Sicilian politician charters plane to fly northern Italy workers home for Christmas",
+        "url": "https://www.theguardian.com/world/2026/dec/15/sicilian-politician-charters-plane-to-fly-northern-italy-workers-home-for-christmas",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "ROBYN",
+      "clue": "Swedish pop star who released her acclaimed album Sexistential in 2026.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best albums of 2026: No 4 – Robyn: Sexistential",
+        "url": "https://www.theguardian.com/music/2026/dec/15/the-50-best-albums-of-2026-no-4-robyn-sexistential",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "WALSH",
+      "clue": "Former Iata director general investigated over a relationship with a female colleague.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions",
+        "url": "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "SEARLE",
+      "clue": "Darts player who edged out Tom Sykes in a thrilling sudden-death world championship leg.",
+      "topic": "sports",
+      "source": {
+        "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "BACHARACH",
+      "clue": "Surname of the composer whose classic songs were famously recorded by Dionne Warwick.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’",
+        "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "HUGHES",
+      "clue": "Surname of the Emmy-nominated documentarian directing Johnny Depp's upcoming series.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "THIEL",
+      "clue": "Tech billionaire whose firm Palantir had its NHS data contract ended.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NHS England demands recovery plan from outsourcer Accenture after targets missed",
+        "url": "https://www.theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "WANDERERS",
+      "clue": "Ground hosting a full house for the opening Test between England and South Africa.",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root insists ‘not many people give us a chance’ of beating South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/stephen-fleming-england-test-head-coach-south-africa-pakistan-super-league-ipl-auction-cricket",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ROBYN"
+        },
+        {
+          "word": "4D",
+          "guess": "SEARLE"
+        },
+        {
+          "word": "8A",
+          "guess": "WANDERERS"
+        },
+        {
+          "word": "5A",
+          "guess": "BACHARACH"
+        },
+        {
+          "word": "7A",
+          "guess": "THIEL"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "CATANIA"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ROBYN"
+        },
+        {
+          "word": "5A",
+          "guess": "BACHARACH"
+        },
+        {
+          "word": "4D",
+          "guess": "SEARLE"
+        },
+        {
+          "word": "6D",
+          "guess": "HUGHES"
+        },
+        {
+          "word": "7A",
+          "guess": "THIEL"
+        },
+        {
+          "word": "8A",
+          "guess": "WANDERERS"
+        },
+        {
+          "word": "1D",
+          "guess": "CATANIA"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PALERMO"
+        },
+        {
+          "word": "2D",
+          "guess": "ROBYN"
+        },
+        {
+          "word": "3A",
+          "guess": "WALSH"
+        },
+        {
+          "word": "4D",
+          "guess": "SEARLE"
+        },
+        {
+          "word": "7A",
+          "guess": "THIEL"
+        },
+        {
+          "word": "5A",
+          "guess": "BACHARACH"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

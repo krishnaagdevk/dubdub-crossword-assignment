@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "O####A#D#",
+    "I##F#R#R#",
+    "LIVERPOOL",
+    "#N#U#E#U#",
+    "#D#D#G#G#",
+    "#I###G#H#",
+    "#ATHEIST#",
+    "#####O###",
+    "#DARTS###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "OIL",
+      "clue": "Commodity whose global price jumped following reports of planned military strikes.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ARPEGGIOS",
+      "clue": "Tireless musical chord patterns running under a composer's work.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I’ve spent a good portion of my life seeking out the particular ecstasy of Philip Glass’s music’",
+        "url": "https://www.theguardian.com/music/2026/dec/31/ive-spent-a-good-portion-of-my-life-seeking-out-the-particular-ecstasy-of-philip-glasss-music",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "DROUGHT",
+      "clue": "Severe dry spell that drove nomadic pastoralists to migrate in the early 1970s.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+        "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "FEUD",
+      "clue": "Bitter ongoing disagreement between a director and a writer over a Vietnam war movie.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "LIVERPOOL",
+      "clue": "Merseyside football club involved in a 5-2 comeback.",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "INDIA",
+      "clue": "South Asian nation hosting an upcoming cricket tour.",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ATHEIST",
+      "clue": "Philosophical stance required of members of the ruling Communist party in Beijing.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "China accused of crackdown on unofficial Christian groups in 2026",
+        "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "DARTS",
+      "clue": "Precision sport played with feathered missiles.",
+      "topic": "sports",
+      "source": {
+        "title": "‘I don’t feel any different’: Beau Greaves on becoming a female darts trailblazer",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "OIL"
+        },
+        {
+          "word": "5A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "4D",
+          "guess": "FEUD"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "8A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2D",
+          "guess": "ARPEGGIOS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "OIL"
+        },
+        {
+          "word": "4D",
+          "guess": "FEUD"
+        },
+        {
+          "word": "2D",
+          "guess": "ARPEGGIOS"
+        },
+        {
+          "word": "8A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "5A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "ATHEISM"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "OIL"
+        },
+        {
+          "word": "3D",
+          "guess": "DROUGHT"
+        },
+        {
+          "word": "4D",
+          "guess": "FEUD"
+        },
+        {
+          "word": "7A",
+          "guess": "ATHEIST"
+        },
+        {
+          "word": "6D",
+          "guess": "INDIA"
+        },
+        {
+          "word": "5A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "8A",
+          "guess": "DARTS"
+        },
+        {
+          "word": "2D",
+          "guess": "ARPEGGIOS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

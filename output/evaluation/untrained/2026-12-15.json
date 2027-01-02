@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2026-12-15",
+  "news_date": "2026-12-15",
+  "grid": [
+    "#EIFFEL##",
+    "######I#L",
+    "PIRATES#E",
+    "#A#I##B#E",
+    "#T#R##O#D",
+    "RAMBLINGS",
+    "###U#####",
+    "BRISBANE#",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "EIFFEL",
+      "clue": "Parisian landmark scaled by Adam Lockwood in a Channel 4 documentary.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Skyclimber: Scaling the Eiffel Tower review – you will be clutching your sofa for dear life",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/skyclimber-adam-lockwood-scaling-the-eiffel-tower-review",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "LISBON",
+      "clue": "Portuguese capital where whistleblower Rui Pinto was assaulted in April.",
+      "topic": "sports",
+      "source": {
+        "title": "Rui Pinto to lose safe house after Portuguese authorities confirm end of protected status",
+        "url": "https://www.theguardian.com/football/2026/dec/15/rui-pinto-lose-safe-house-portuguese-authorities-end-protected-witness-status-whistleblower-manchester-city",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "LEEDS",
+      "clue": "Location of an upcoming FA Cup third-round tie for Crystal Palace.",
+      "topic": "sports",
+      "source": {
+        "title": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
+        "url": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "PIRATES",
+      "clue": "Swashbuckling film franchise in which Captain Jack Sparrow made over $4bn.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "IATA",
+      "clue": "Global aviation trade association whose staff raised bullying concerns.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Staff at aviation body Iata seek inquiry into alleged bullying and poor working conditions",
+        "url": "https://www.theguardian.com/business/2026/dec/15/iata-staff-inquiry-alleged-poor-working-conditions",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "AIRBUS",
+      "clue": "Aircraft type chartered by a regional leader to fly voters home.",
+      "topic": "current_affairs",
+      "source": {
+        "title": " Sicilian politician charters plane to fly northern Italy workers home for Christmas",
+        "url": "https://www.theguardian.com/world/2026/dec/15/sicilian-politician-charters-plane-to-fly-northern-italy-workers-home-for-christmas",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "RAMBLINGS",
+      "clue": "BBC Radio outdoor series that Balding stepped down from after 26 years.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Radio 4 names Clare Balding as new host of Desert Island Discs ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/15/radio-4-names-clare-balding-new-host-desert-island-discs",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "BRISBANE",
+      "clue": "Australian host city whose 2032 Olympics face traditional sports under threat.",
+      "topic": "sports",
+      "source": {
+        "title": "Golf, equestrian and hockey under threat for 2032 Brisbane Olympics – but futsal may get call",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/golf-equestrian-hockey-under-threat-2032-brisbane-olympics",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "3D",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "2D",
+          "guess": "LISBON"
+        },
+        {
+          "word": "1A",
+          "guess": "EIFFEL"
+        },
+        {
+          "word": "5D",
+          "guess": "IATA"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMBLINGS"
+        },
+        {
+          "word": "4A",
+          "guess": "PIRATES"
+        },
+        {
+          "word": "6D",
+          "guess": "AIRBUS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "1A",
+          "guess": "EIFFEL"
+        },
+        {
+          "word": "4A",
+          "guess": "PIRATES"
+        },
+        {
+          "word": "5D",
+          "guess": "IATA"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMBLINGS"
+        },
+        {
+          "word": "2D",
+          "guess": "LISBON"
+        },
+        {
+          "word": "6D",
+          "guess": "AIRBUS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "BRISBANE"
+        },
+        {
+          "word": "5D",
+          "guess": "IATA"
+        },
+        {
+          "word": "1A",
+          "guess": "EIFFEL"
+        },
+        {
+          "word": "6D",
+          "guess": "AIRBUS"
+        },
+        {
+          "word": "4A",
+          "guess": "PIRATES"
+        },
+        {
+          "word": "7A",
+          "guess": "RAMBLINGS"
+        },
+        {
+          "word": "2D",
+          "guess": "LISBON"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

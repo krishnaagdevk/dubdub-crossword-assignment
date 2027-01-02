@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2026-12-18",
+  "news_date": "2026-12-18",
+  "grid": [
+    "###AMAZON",
+    "####U####",
+    "K#BILBAO#",
+    "E#A#T####",
+    "R#K#A#I##",
+    "CHERNOBYL",
+    "H#R###I##",
+    "######Z##",
+    "##TESLA##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "AMAZON",
+      "clue": "Tech giant that teamed up with CMAT for a reworked Christmas single.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+        "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MULTAN",
+      "clue": "PSL franchise that offered Brook a lucrative deal",
+      "topic": "sports",
+      "source": {
+        "title": "ECB criticised over block on Harry Brook’s Pakistan Super League move",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/players-body-ecb-pakistan-super-league-harry-brook-affair-cricket",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "KERCH",
+      "clue": "Strait and rail bridge targeted by Ukrainian drones linking Crimea to Russia",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+        "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "BILBAO",
+      "clue": "Spanish city where the Guggenheim opened an early international satellite museum.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "BAKER",
+      "clue": "Young English bowler who landed a £2m IPL deal",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "IBIZA",
+      "clue": "Spanish island visited by UK construction workers taking cartel golf trips",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf ",
+        "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CHERNOBYL",
+      "clue": "Nuclear disaster referenced by a resigning Google researcher warning about AI risks",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "TESLA",
+      "clue": "Electric vehicle where a chatbot suggested a shooter hide during a battle.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
+        "url": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KERCH"
+        },
+        {
+          "word": "6A",
+          "guess": "CHERNOBYL"
+        },
+        {
+          "word": "4D",
+          "guess": "BAKER"
+        },
+        {
+          "word": "2D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "5D",
+          "guess": "IBIZA"
+        },
+        {
+          "word": "4A",
+          "guess": "BILBAO"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "TESLA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "7A",
+          "guess": "TESLA"
+        },
+        {
+          "word": "4A",
+          "guess": "BILBAO"
+        },
+        {
+          "word": "3D",
+          "guess": "KERCH"
+        },
+        {
+          "word": "6A",
+          "guess": "CHERNOBYL"
+        },
+        {
+          "word": "2D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "5D",
+          "guess": "IBIZA"
+        },
+        {
+          "word": "4D",
+          "guess": "BAKER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KERCH"
+        },
+        {
+          "word": "6A",
+          "guess": "CHERNOBYL"
+        },
+        {
+          "word": "5D",
+          "guess": "IBIZA"
+        },
+        {
+          "word": "4D",
+          "guess": "BAKER"
+        },
+        {
+          "word": "4A",
+          "guess": "BILBAO"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

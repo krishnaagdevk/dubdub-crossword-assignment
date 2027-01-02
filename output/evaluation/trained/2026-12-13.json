@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-13",
+  "news_date": "2026-12-13",
+  "grid": [
+    "STARLINK#",
+    "O###I####",
+    "L#S#O#C##",
+    "NETANYAHU",
+    "I#R#S#R##",
+    "T#O###L##",
+    "##LARKIN#",
+    "##L###L##",
+    "###CLEESE"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "STARLINK",
+      "clue": "Elon Musk’s satellite communications network facing a new European rival push.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+        "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SOLNIT",
+      "clue": "Environmentalist who narrates the live documentary Trees alongside Sam Green.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s an invitation to pleasure’: Sam Green on his live documentary Trees",
+        "url": "https://www.theguardian.com/film/2026/dec/13/sam-green-on-his-live-documentary-trees",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "LIONS",
+      "clue": "England's representative cricket squad that recently drew with South Africa A in Pretoria.",
+      "topic": "sports",
+      "source": {
+        "title": "Carse in contention for England Test recall in South Africa after Lions display",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/brydon-carse-england-test-recall-south-africa-lions-cricket",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "STROLL",
+      "clue": "Aston Martin Formula One driver who had controversial drone maker branding on his car.",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Martin terminate deal with Israeli drone maker Ondas after backlash",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-end-deal-isreali-drone-maker-ondas-backlash-formula-one",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "CARLILE",
+      "clue": "Singer whose honest playlist features Elton John, George Michael, and Jeff Buckley.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I memorised every single Elton John song from the time I was 11’: Brandi Carlile’s honest playlist",
+        "url": "https://www.theguardian.com/music/2026/dec/13/brandi-carlile-honest-playlist-elton-john-mariah-carey-george-michael",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "NETANYAHU",
+      "clue": "Surname of the Israeli leader who applauded crowds at a violent anti-government protest.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest ",
+        "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "LARKIN",
+      "clue": "Crystal Palace player who twice equalised against Manchester City in the WSL.",
+      "topic": "sports",
+      "source": {
+        "title": "WSL roundup: Manchester City falter again and Olsson hits four in 16 minutes for Liverpool",
+        "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-city-united-brighton-wsl",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "CLEESE",
+      "clue": "Python veteran who caused a stir by endorsing hard-right Restore Britain leader.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Lost our sense of humour’: Michael Palin laments feud between Monty Python co-stars",
+        "url": "https://www.theguardian.com/culture/2026/dec/13/michael-palin-laments-feud-between-monty-python-co-stars-eric-idle-john-cleese",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "2D",
+          "guess": "LIONS"
+        },
+        {
+          "word": "1A",
+          "guess": "STARLINK"
+        },
+        {
+          "word": "3D",
+          "guess": "STROLL"
+        },
+        {
+          "word": "6A",
+          "guess": "LARKIN"
+        },
+        {
+          "word": "4D",
+          "guess": "CARLILE"
+        },
+        {
+          "word": "7A",
+          "guess": "CLEESE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STARLINK"
+        },
+        {
+          "word": "7A",
+          "guess": "CLEESE"
+        },
+        {
+          "word": "1D",
+          "guess": "SOLNIT"
+        },
+        {
+          "word": "5A",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "2D",
+          "guess": "LIONS"
+        },
+        {
+          "word": "4D",
+          "guess": "CARLILE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "STARLINK"
+        },
+        {
+          "word": "5A",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "2D",
+          "guess": "LIONS"
+        },
+        {
+          "word": "4D",
+          "guess": "CARLILE"
+        },
+        {
+          "word": "3D",
+          "guess": "STROLL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "CLEESE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

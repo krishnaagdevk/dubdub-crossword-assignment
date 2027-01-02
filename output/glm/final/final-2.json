@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "###P#####",
+    "#HEALER##",
+    "A##Y#####",
+    "L##W#L###",
+    "T##A#YOBE",
+    "M##L#O##M",
+    "AVALANCHE",
+    "N#######R",
+    "####RUGBY"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "PAYWALL",
+      "clue": "Critics scoffed at subscriptions on DAB or FM radio",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK challenged over BBC paywall plans",
+        "url": "https://www.theguardian.com/politics/2026/dec/31/reform-uk-challenged-over-bbc-paywall-plans-zia-yusuf",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "HEALER",
+      "clue": "D'Leesa's single whose video shows her in a black void promising to ease her lover's pain",
+      "topic": "entertainment",
+      "source": {
+        "title": "The musicians you need to know in 2027: D’Leesa, the ‘soft sapphic soul’ star breaking out of her bedroom",
+        "url": "https://www.theguardian.com/culture/2026/dec/31/the-musicians-you-need-to-know-in-2027-dleesa",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "ALTMAN",
+      "clue": "Sam ___, OpenAI co-founder played by Andrew Garfield in the film Artificial",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+        "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "LYON",
+      "clue": "Nathan ___, veteran spinner set to tour India with Australia",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 6,
+      "answer": "YOBE",
+      "clue": "Nigerian state where about 27,000 expelled Mahamids arrived by camel and on foot",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+        "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "EMERY",
+      "clue": "He asked why McAtee's tackle drew only a booking",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "AVALANCHE",
+      "clue": "Snow disaster feared to have killed at least 65 in a Kashmiri village",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+        "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "RUGBY",
+      "clue": "Borough leading the division five points above Stoke's women",
+      "topic": "sports",
+      "source": {
+        "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+        "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LYON"
+        },
+        {
+          "word": "8A",
+          "guess": "RUGBY"
+        },
+        {
+          "word": "6D",
+          "guess": "EMERY"
+        },
+        {
+          "word": "7A",
+          "guess": "AVALANCHE"
+        },
+        {
+          "word": "5A",
+          "guess": "YOBE"
+        },
+        {
+          "word": "3D",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "1D",
+          "guess": "PAYWALL"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "HEALER"
+        },
+        {
+          "word": "3D",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "4D",
+          "guess": "LYON"
+        },
+        {
+          "word": "7A",
+          "guess": "AVALANCHE"
+        },
+        {
+          "word": "1D",
+          "guess": "PAYWALL"
+        },
+        {
+          "word": "5A",
+          "guess": "YOBE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "EZEKI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LYON"
+        },
+        {
+          "word": "5A",
+          "guess": "YOBE"
+        },
+        {
+          "word": "7A",
+          "guess": "AVALANCHE"
+        },
+        {
+          "word": "1D",
+          "guess": "PAYWALL"
+        },
+        {
+          "word": "3D",
+          "guess": "ALTMAN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "EMERY"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

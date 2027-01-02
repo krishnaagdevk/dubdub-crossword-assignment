@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "####AHMED",
+    "###G#A###",
+    "#B#I#C###",
+    "#A#U#K#R#",
+    "#R#SWEDEN",
+    "#C#E#R#F#",
+    "BOMPASTOR",
+    "#L#P###R#",
+    "SAVELL#M#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "AHMED",
+      "clue": "Surname of the \"Bait\" creator and star who plays desperate actor Shah Latif.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I taught Patrick Stewart the word bloodclaat!’ Riz Ahmed on his wickedly funny hit show ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/riz-ahmed-interview-bait-patrick-stewart",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "HACKERS",
+      "clue": "Cybercriminals who accessed millions of names and addresses via an unpatched HMRC server.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "GIUSEPPE",
+      "clue": "Character who proudly declares he no longer lives like a pig in Potter's Field.",
+      "topic": "entertainment",
+      "source": {
+        "title": "It is a Christmas classic – but in 2026, It’s a Wonderful Life is becoming an anxiety-inducing watch",
+        "url": "https://www.theguardian.com/film/2026/dec/23/christmas-classic-its-a-wonderful-life-an-anxiety-inducing-watch-in-2026",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "BARCOLA",
+      "clue": "Player whose contact with Destiny Udogie sparked penalty complaints from Roberto De Zerbi.",
+      "topic": "sports",
+      "source": {
+        "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+        "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "REFORM",
+      "clue": "Party whose Christmas ad featuring Nigel Farage was filmed in a village church.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK Christmas advert filmed in village church despite diocese warning against it",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/peterborough-diocese-reform-uk-christmas-advert-church",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "SWEDEN",
+      "clue": "EU country with the highest rate of post-Brexit residency application rejections.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+        "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BOMPASTOR",
+      "clue": "Chelsea women's team manager whose league leaders welcomed back striker Sam Kerr.",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SAVELL",
+      "clue": "Surname of young actor Oliver who stars as teenage diarist Adrian Mole.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Oliver Savell is fantastic as teenage diarist Adrian Mole ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "BARCOLA"
+        },
+        {
+          "word": "8A",
+          "guess": "SAVELL"
+        },
+        {
+          "word": "7A",
+          "guess": "BOMPASTOR"
+        },
+        {
+          "word": "6A",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "5D",
+          "guess": "REFORM"
+        },
+        {
+          "word": "2D",
+          "guess": "HACKERS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AHMED"
+        },
+        {
+          "word": "3D",
+          "guess": "GIUSEPPE"
+        },
+        {
+          "word": "5D",
+          "guess": "REFORM"
+        },
+        {
+          "word": "8A",
+          "guess": "SAVELL"
+        },
+        {
+          "word": "6A",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "2D",
+          "guess": "HACKERS"
+        },
+        {
+          "word": "7A",
+          "guess": "BOMPASTOR"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "5D",
+          "guess": "REFORM"
+        },
+        {
+          "word": "2D",
+          "guess": "HACKERS"
+        },
+        {
+          "word": "8A",
+          "guess": "SAVELL"
+        },
+        {
+          "word": "7A",
+          "guess": "BOMPASTOR"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

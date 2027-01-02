@@ -1,0 +1,44 @@
+{
+  "trained": {
+    "mean_outside_band": 0.111,
+    "in_band": "8/9",
+    "scores": [
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 6
+      },
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 7
+      }
+    ]
+  },
+  "baseline": {
+    "mean_outside_band": 1.0,
+    "in_band": "3/9",
+    "scores": [
+      {
+        "sports_fan": 7,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 6
+      },
+      {
+        "sports_fan": 6,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 8
+      },
+      {
+        "sports_fan": 7,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      }
+    ]
+  }
+}

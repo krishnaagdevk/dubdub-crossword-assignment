@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2026-12-14",
+  "news_date": "2026-12-14",
+  "grid": [
+    "###B##B#C",
+    "#N#E##R#A",
+    "TERRORIST",
+    "#T#L##S##",
+    "#FLIGHTS#",
+    "#L#N##O##",
+    "#I##HALES",
+    "EXIT#####",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "BERLIN",
+      "clue": "European government caught in an international court crossfire.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel",
+        "url": "https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BRISTOL",
+      "clue": "English rugby club that signed All Black star Beauden Barrett for 2027.",
+      "topic": "sports",
+      "source": {
+        "title": "All Black Beauden Barrett to join Bristol in 2027 on reported £1m-a-year deal",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/all-black-beauden-barrett-bristol-bears-new-zealand-rugby-union",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "CAT",
+      "clue": "Four-legged pet that provides solace when old festive traditions prove to be a farce.",
+      "topic": "entertainment",
+      "source": {
+        "title": "All I want for Christmas is who? Writers on the best festive songs you might not know",
+        "url": "https://www.theguardian.com/music/2026/dec/14/writers-on-the-best-christmas-songs-you-might-not-know",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "NETFLIX",
+      "clue": "Streaming giant that captured US broadcast rights for the World Cup.",
+      "topic": "sports",
+      "source": {
+        "title": "Don Garber says Netflix World Cup deal encapsulates ‘disruptive’ sports media environment",
+        "url": "https://www.theguardian.com/football/2026/dec/14/mls-don-garber-state-of-the-league-world-cup-netflix-apple",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TERRORIST",
+      "clue": "Type of villainous role frequently played by Al Leong in blockbuster films.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Al Leong, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
+        "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "FLIGHTS",
+      "clue": "Scheduled airline journeys that were grounded due to major tech outages.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "HALES",
+      "clue": "Former England cricketer launching an appeal against ECB policy.",
+      "topic": "sports",
+      "source": {
+        "title": "ECB could face legal challenge to franchise commitments from Alex Hales",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/ecb-legal-challenge-taliban-backed-afghan-t20-league-cricket-alex-hales",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "EXIT",
+      "clue": "Departure from the North Sea oil basin announced by a major energy firm.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+        "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "HALES"
+        },
+        {
+          "word": "2D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "4D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "6A",
+          "guess": "FLIGHTS"
+        },
+        {
+          "word": "5A",
+          "guess": "TERRORIST"
+        },
+        {
+          "word": "8A",
+          "guess": "EXIT"
+        },
+        {
+          "word": "3D",
+          "guess": "CAT"
+        },
+        {
+          "word": "1D",
+          "guess": "BERLIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "3D",
+          "guess": "CAT"
+        },
+        {
+          "word": "4D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "5A",
+          "guess": "TERRORIST"
+        },
+        {
+          "word": "8A",
+          "guess": "EXIT"
+        },
+        {
+          "word": "6A",
+          "guess": "FLIGHTS"
+        },
+        {
+          "word": "7A",
+          "guess": "HALES"
+        },
+        {
+          "word": "1D",
+          "guess": "BERLIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "4D",
+          "guess": "NETFLIX"
+        },
+        {
+          "word": "6A",
+          "guess": "FLIGHTS"
+        },
+        {
+          "word": "7A",
+          "guess": "HALES"
+        },
+        {
+          "word": "8A",
+          "guess": "EXIT"
+        },
+        {
+          "word": "5A",
+          "guess": "TERRORIST"
+        },
+        {
+          "word": "1D",
+          "guess": "BERLIN"
+        },
+        {
+          "word": "3D",
+          "guess": "CAT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

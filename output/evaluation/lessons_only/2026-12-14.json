@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "lessons_only-2026-12-14",
+  "news_date": "2026-12-14",
+  "grid": [
+    "####BOND#",
+    "####E####",
+    "#F#INDIGO",
+    "#E##Z####",
+    "DRAGONFLY",
+    "#R#####E#",
+    "#ANDERSON",
+    "#R#####N#",
+    "RIINA##G#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "BOND",
+      "clue": "Famous fictional spy whose casting led to public outcry over the actor's views.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Pattinson is not a misogynist. Will this be a problem if he’s playing James Bond?",
+        "url": "https://www.theguardian.com/film/2026/dec/14/robert-pattinson-is-not-a-misogynist-james-bond",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BENZO",
+      "clue": "Eccentric and lonely innkeeper who hosts Lee in the second season.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Two Seasons, Two Strangers review – pair of manga tales become an intriguing, intricate and intelligent character study",
+        "url": "https://www.theguardian.com/film/2026/dec/14/two-seasons-two-strangers-review",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "FERRARI",
+      "clue": "F1 team whose principal Fred Vasseur resigned after a season of intra-team clashes.",
+      "topic": "sports",
+      "source": {
+        "title": "Ferrari team principal Fred Vasseur resigns after season of driver clashes",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "INDIGO",
+      "clue": "Indian airline that had to cancel nearly 300 flights following Microsoft cloud outages.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DRAGONFLY",
+      "clue": "Hacking group associated with Russia's FSB Centre 16 linked to critical infrastructure.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+        "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "LEONG",
+      "clue": "Surname of the martial artist and stuntman dubbed Hollywood's most killed man.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Al Leong, martial artist and Hollywood stuntman who appeared in Die Hard and Lethal Weapon, dies aged 74",
+        "url": "https://www.theguardian.com/film/2026/dec/14/al-leong-death-martial-artist-hollywood-stuntman-die-hard-lethal-weapon-films",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ANDERSON",
+      "clue": "Gary, the former darts champion facing Michael Smith in a PDC worlds second-round match.",
+      "topic": "sports",
+      "source": {
+        "title": "Michael Smith delivers vintage darts display to set up PDC worlds clash with Anderson",
+        "url": "https://www.theguardian.com/sport/2026/dec/14/pdc-world-darts-michael-smith-rob-cross-muramatsu",
+        "published_date": "2026-12-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "RIINA",
+      "clue": "Notorious Cosa Nostra boss whose Sicilian cemetery grave attracted selfie-taking tourists.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Corleone cracks down on ‘macabre’ selfie tourism at graves of mafia bosses",
+        "url": "https://www.theguardian.com/world/2026/dec/14/corleone-sicily-fine-tourists-film-photos-mafia-graves",
+        "published_date": "2026-12-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "6A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "1A",
+          "guess": "BOND"
+        },
+        {
+          "word": "5D",
+          "guess": "LEONG"
+        },
+        {
+          "word": "4A",
+          "guess": "DRAGONFLY"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "RIINA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BOND"
+        },
+        {
+          "word": "2D",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "1D",
+          "guess": "BENZO"
+        },
+        {
+          "word": "5D",
+          "guess": "LEONG"
+        },
+        {
+          "word": "6A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "3A",
+          "guess": "INDIGO"
+        },
+        {
+          "word": "4A",
+          "guess": "DRAGONFLY"
+        },
+        {
+          "word": "7A",
+          "guess": "RIINA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BOND"
+        },
+        {
+          "word": "2D",
+          "guess": "FERRARI"
+        },
+        {
+          "word": "3A",
+          "guess": "INDIGO"
+        },
+        {
+          "word": "4A",
+          "guess": "DRAGONFLY"
+        },
+        {
+          "word": "6A",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "5D",
+          "guess": "LEONG"
+        },
+        {
+          "word": "7A",
+          "guess": "RIINA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

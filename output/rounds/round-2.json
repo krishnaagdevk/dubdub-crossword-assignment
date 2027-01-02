@@ -1,0 +1,240 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-24",
+  "grid": [
+    "####A#P##",
+    "##C#A#U##",
+    "#COOGAN##",
+    "S#L#A#E##",
+    "T#E#A###H",
+    "AUSTRALIA",
+    "R###D###L",
+    "C#######E",
+    "##MYKONOS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "AAGAARD",
+      "clue": "Danish growth minister who helped devise a livestock emissions levy.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+        "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "PUNE",
+      "clue": "City where fans unfurled a 40ft paper effigy of actor Shah Rukh Khan.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "COLES",
+      "clue": "Clerical surname helping run a Victorian-themed television special.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Celebrity Parlour Games review – Miranda Hart is back … with half an hour of absolute nonsense",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/celebrity-parlour-games-review-miranda-hart-bbc",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "COOGAN",
+      "clue": "Steve who makes a guest visit alongside Sam Fender in a fishing special.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Christmas Eve TV: Miranda Hart’s games night is such fun",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/tv-tonight-celebrity-parlour-games-miranda-hart",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "STARC",
+      "clue": "Left-arm paceman whose sustained speed left new teammate Jack Clayton in awe.",
+      "topic": "sports",
+      "source": {
+        "title": "Matt Renshaw ruled out of Boxing Day Test as Cummins and Hazlewood near return",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/cummins-hazlewood-return-australia-boxing-day-test-cricket",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "HALES",
+      "clue": "English cricketer who lost an appeal over a blocked Afghanistan league contract.",
+      "topic": "sports",
+      "source": {
+        "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
+        "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "AUSTRALIA",
+      "clue": "Country facing its biggest property price drop in decades.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+        "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "MYKONOS",
+      "clue": "Island where Emily and Gabriel get lost in winding alleys during a trip.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Emily in Paris final season review – watching this is an absolute chore",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "STARC"
+        },
+        {
+          "word": "7A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "6D",
+          "guess": "HALES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "PUNE"
+        },
+        {
+          "word": "7A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "3D",
+          "guess": "COLES"
+        },
+        {
+          "word": "4A",
+          "guess": "COOGAN"
+        },
+        {
+          "word": "8A",
+          "guess": "MYKONOS"
+        },
+        {
+          "word": "6D",
+          "guess": "HALES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "1D",
+          "guess": "AAGAARD"
+        },
+        {
+          "word": "6D",
+          "guess": "HALES"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

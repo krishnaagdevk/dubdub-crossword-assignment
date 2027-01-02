@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-31",
+  "grid": [
+    "#######G#",
+    "##KASHMIR",
+    "#B##T##L#",
+    "MADLEY#L#",
+    "#Z##P#S##",
+    "DOOMSDAY#",
+    "#U####K##",
+    "#M##MIAMI",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "GILL",
+      "clue": "Indian captain leading the side in the Border-Gavaskar Trophy.",
+      "topic": "sports",
+      "source": {
+        "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
+        "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "KASHMIR",
+      "clue": "Himalayan region struck by heavy snowfall and a deadly village avalanche.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+        "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "STEPS",
+      "clue": "Chart-topping music group stepping into a 2027 television countdown with Rylan Clark.",
+      "topic": "entertainment",
+      "source": {
+        "title": "New Year’s Eve TV: which party will you bring in 2027 with? ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/31/new-years-eve-tv-which-party-will-you-bring-in-2027-with",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "BAZOUM",
+      "clue": "Democratic president of Niger ousted in a July 2023 coup by military junta members.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+        "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "MADLEY",
+      "clue": "Referee who brandished a red card to Tyrone Mings.",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
+        "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "SAKA",
+      "clue": "Arsenal star returning to training after a thigh injury.",
+      "topic": "sports",
+      "source": {
+        "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+        "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "DOOMSDAY",
+      "clue": "Gloomy global prospect debated by Simon Rich and an actor playing Sam Altman.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Our deep soul need for intimacy gets buried by AI rubble’: Andrew Garfield on cults, daddies and doomsday",
+        "url": "https://www.theguardian.com/film/2026/dec/31/andrew-garfield-simon-rich-artificial-interview-ai-sam-altman",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "MIAMI",
+      "clue": "Coastal US city associated with international meetings and presidential praise.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "MADLEY"
+        },
+        {
+          "word": "1D",
+          "guess": "GILL"
+        },
+        {
+          "word": "2A",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "6D",
+          "guess": "SAKA"
+        },
+        {
+          "word": "7A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "3D",
+          "guess": "STEPS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "3D",
+          "guess": "STEPS"
+        },
+        {
+          "word": "7A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "4D",
+          "guess": "BAZOUM"
+        },
+        {
+          "word": "6D",
+          "guess": "SAKA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "KASHMIR"
+        },
+        {
+          "word": "4D",
+          "guess": "BAZOUM"
+        },
+        {
+          "word": "7A",
+          "guess": "DOOMSDAY"
+        },
+        {
+          "word": "8A",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "SAKA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

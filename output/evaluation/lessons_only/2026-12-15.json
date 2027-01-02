@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "lessons_only-2026-12-15",
+  "news_date": "2026-12-15",
+  "grid": [
+    "####C###K",
+    "BACHARACH",
+    "A###T###A",
+    "R#SHAW##W",
+    "C###N###A",
+    "L#D#I###J",
+    "ALEXANDRA",
+    "Y#P######",
+    "S#PINTO##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CATANIA",
+      "clue": "Sicilian destination reachable from northern Italian airports by flights costing over €561.",
+      "topic": "current_affairs",
+      "source": {
+        "title": " Sicilian politician charters plane to fly northern Italy workers home for Christmas",
+        "url": "https://www.theguardian.com/world/2026/dec/15/sicilian-politician-charters-plane-to-fly-northern-italy-workers-home-for-christmas",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "KHAWAJA",
+      "clue": "Test batsman whose autobiography reignited the 2018 ball-tampering furore.",
+      "topic": "sports",
+      "source": {
+        "title": "David Warner reveals mental toll of sandpapergate as he accuses Cricket Australia of creating ‘narrative’",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/david-warner-reveals-mental-toll-of-sandpapergate",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "BACHARACH",
+      "clue": "Legendary songwriter whose 1960s classics were sung by Dionne Warwick.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’",
+        "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "BARCLAYS",
+      "clue": "Major British bank on the hook for motor finance compensation after a scheme was scrapped.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "£9.1bn car finance compensation scheme scrapped: what happens with payouts?",
+        "url": "https://www.theguardian.com/business/2026/dec/15/car-finance-compensation-scheme-payouts-drivers-fca",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "SHAW",
+      "clue": "Composer who created the striking orchestral soundtrack for a documentary about trees.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Trees: In Six Parts review – Caroline Shaw’s striking soundtrack surges, circles and entwines Sam Green’s documentary",
+        "url": "https://www.theguardian.com/music/2026/dec/15/trees-in-six-parts-review-caroline-shaw-barbican-sam-green",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 3,
+      "answer": "DEPP",
+      "clue": "Actor who will participate in an upcoming four-part Netflix docuseries.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Johnny Depp to take part in Netflix docuseries: ‘Nothing was off limits’",
+        "url": "https://www.theguardian.com/film/2026/dec/15/johnny-depp-netflix-docuseries",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "ALEXANDRA",
+      "clue": "London palace stage hosting PDC World Darts championship drama.",
+      "topic": "sports",
+      "source": {
+        "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "PINTO",
+      "clue": "Football Leaks whistleblower facing the end of his protected-witness status.",
+      "topic": "sports",
+      "source": {
+        "title": "Rui Pinto to lose safe house after Portuguese authorities confirm end of protected status",
+        "url": "https://www.theguardian.com/football/2026/dec/15/rui-pinto-lose-safe-house-portuguese-authorities-end-protected-witness-status-whistleblower-manchester-city",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SHAW"
+        },
+        {
+          "word": "5D",
+          "guess": "DEPP"
+        },
+        {
+          "word": "6A",
+          "guess": "ALEXANDRA"
+        },
+        {
+          "word": "7A",
+          "guess": "PINTO"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAWAJA"
+        },
+        {
+          "word": "3D",
+          "guess": "BARCLAYS"
+        },
+        {
+          "word": "3A",
+          "guess": "BACHARACH"
+        },
+        {
+          "word": "1D",
+          "guess": "CATANIA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "SHAW"
+        },
+        {
+          "word": "3A",
+          "guess": "BACHARACH"
+        },
+        {
+          "word": "5D",
+          "guess": "DEPP"
+        },
+        {
+          "word": "7A",
+          "guess": "PINTO"
+        },
+        {
+          "word": "1D",
+          "guess": "CATANIA"
+        },
+        {
+          "word": "6A",
+          "guess": "ALEXANDRA"
+        },
+        {
+          "word": "3D",
+          "guess": "BARCLAYS"
+        },
+        {
+          "word": "2D",
+          "guess": "KHAWAJA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CATANIA"
+        },
+        {
+          "word": "3A",
+          "guess": "BACHARACH"
+        },
+        {
+          "word": "3D",
+          "guess": "BARCLAYS"
+        },
+        {
+          "word": "7A",
+          "guess": "PINTO"
+        },
+        {
+          "word": "4A",
+          "guess": "SHAW"
+        },
+        {
+          "word": "5D",
+          "guess": "DEPP"
+        },
+        {
+          "word": "6A",
+          "guess": "ALEXANDRA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

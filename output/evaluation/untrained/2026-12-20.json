@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2026-12-20",
+  "news_date": "2026-12-20",
+  "grid": [
+    "########M",
+    "##J#P#R#A",
+    "MIAMI#O#N",
+    "##G#P#O#D",
+    "STUDENT#E",
+    "##A#####L",
+    "CHRISTMAS",
+    "########O",
+    "###TINTIN"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MANDELSON",
+      "clue": "Former UK man in Washington whose security vetting sparked a political scandal.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "What happened next: the Peter Mandelson vetting scandal – and the downfall of Keir Starmer",
+        "url": "https://www.theguardian.com/politics/2026/dec/20/what-happened-next-peter-mandelson-vetting-scandal-downfall-keir-starmer",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "JAGUAR",
+      "clue": "British carmaker whose electric vehicle owners face battery charging limits.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+        "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "PIPE",
+      "clue": "Surfing's ultimate proving ground hosting a final.",
+      "topic": "sports",
+      "source": {
+        "title": "Molly Picklum wins back-to-back world surfing titles as Medina claims his fourth",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/molly-picklum-wins-back-to-back-world-surfing-titles-as-medina-claims-his-fourth",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "ROOT",
+      "clue": "England cricket captain who urged his team on.",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Root urges England to kick on after Test triumph: ‘Our dream is lofty, it’s miles off’",
+        "url": "https://www.theguardian.com/sport/2026/dec/20/joe-root-england-south-africa-first-test-victory-wanderers-cricket",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "MIAMI",
+      "clue": "Florida city where a G20 summit was held this week.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Charities call on ministers to prioritise women’s rights at next year’s G20",
+        "url": "https://www.theguardian.com/world/2026/dec/20/charities-call-to-prioritise-womens-rights-next-g20",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "STUDENT",
+      "clue": "University person whose years were redefined by receiving DJ decks.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The gift that changed me: the DJ decks that redefined my student years",
+        "url": "https://www.theguardian.com/music/2026/dec/20/the-gift-that-changed-me-the-dj-decks-that-redefined-my-student-years",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CHRISTMAS",
+      "clue": "Festive season that prompts a fierce race for the number one single.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kylie Minogue: festive No 1 with new version of last year’s hit would be ‘Christmas miracle’",
+        "url": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+        "published_date": "2026-12-20"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "TINTIN",
+      "clue": "Comic book reporter investigating mysteries involving a model galleon.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Macaulay Culkin on the decks! Bob Mortimer’s Shipping Forecast! Your guide to the greatest Christmas radio",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/macaulay-culkin-on-the-decks-bob-mortimers-shipping-forecast-your-guide-to-the-greatest-christmas-radio",
+        "published_date": "2026-12-20"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "2D",
+          "guess": "JAGUAR"
+        },
+        {
+          "word": "6A",
+          "guess": "STUDENT"
+        },
+        {
+          "word": "3D",
+          "guess": "PIPE"
+        },
+        {
+          "word": "1D",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "7A",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "8A",
+          "guess": "TINTIN"
+        },
+        {
+          "word": "5A",
+          "guess": "MIAMI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "2D",
+          "guess": "JAGUAR"
+        },
+        {
+          "word": "6A",
+          "guess": "STUDENT"
+        },
+        {
+          "word": "4D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "7A",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "8A",
+          "guess": "TINTIN"
+        },
+        {
+          "word": "5A",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "3D",
+          "guess": "PIPE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MANDELSON"
+        },
+        {
+          "word": "2D",
+          "guess": "JAGUAR"
+        },
+        {
+          "word": "5A",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "4D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "6A",
+          "guess": "STUDENT"
+        },
+        {
+          "word": "7A",
+          "guess": "CHRISTMAS"
+        },
+        {
+          "word": "3D",
+          "guess": "PIPE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

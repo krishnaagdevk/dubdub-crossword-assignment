@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#########",
+    "A####R###",
+    "NEWCASTLE",
+    "D##L#P###",
+    "E##A#C#P#",
+    "RADUCANU#",
+    "S##D###T#",
+    "OATES##I#",
+    "N####PINS"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "ANDERSON",
+      "clue": "Gary ___, 56, beat Daryl Gurney 4-0 to reach the darts quarter-finals",
+      "topic": "sports",
+      "source": {
+        "title": "Gary Anderson’s vintage display sets up blockbuster clash with Ross Smith",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/darts-world-championship-anderson-gurney-gilding-schindler-smith-bunting-humphries-wattimena",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "RSPCA",
+      "clue": "Charity whose posted images of the rescue were called AI-generated",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’ ",
+        "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "NEWCASTLE",
+      "clue": "North-east track where Loughnane rode his record-breaking 307th winner",
+      "topic": "sports",
+      "source": {
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "CLAUDE",
+      "clue": "Chatbot whose agents ran an Iranian opposition influence operation",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI agents could be tasked with running disinformation drives, experts warn",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "PUTIN",
+      "clue": "Trump came away feeling this Russian leader would like 'peace'",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+        "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "RADUCANU",
+      "clue": "Emma ___, back from a stress fracture to play the United Cup in Sydney",
+      "topic": "sports",
+      "source": {
+        "title": "Emma Raducanu confident in body before latest comeback at United Cup",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "OATES",
+      "clue": "Novelist Joyce Carol who insulted Seth Rogen's looks on X, then apologised to his mother",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "PINS",
+      "clue": "Rainbow badges edited out of a University Challenge episode by the BBC",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s ridiculous censorship!’ Meet the people banned by the BBC … for wearing feather and watermelon badges",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/30/its-ridiculous-censorship-meet-the-people-banned-by-the-bbc-for-wearing-feather-and-watermelon-badges",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "6A",
+          "guess": "RADUCANU"
+        },
+        {
+          "word": "3A",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "7A",
+          "guess": "OATES"
+        },
+        {
+          "word": "8A",
+          "guess": "LGBT"
+        },
+        {
+          "word": "5D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "4D",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "2D",
+          "guess": "RSPCA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "OATES"
+        },
+        {
+          "word": "6A",
+          "guess": "RADUCANU"
+        },
+        {
+          "word": "3A",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "1D",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "8A",
+          "guess": "PINS"
+        },
+        {
+          "word": "5D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "4D",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "2D",
+          "guess": "ASPCA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "2D",
+          "guess": "RSPCA"
+        },
+        {
+          "word": "5D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "6A",
+          "guess": "RADUCANU"
+        },
+        {
+          "word": "7A",
+          "guess": "OATES"
+        },
+        {
+          "word": "3A",
+          "guess": "NEWCASTLE"
+        },
+        {
+          "word": "1D",
+          "guess": "ANDERSON"
+        },
+        {
+          "word": "8A",
+          "guess": "PINS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

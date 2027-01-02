@@ -1,0 +1,234 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-23",
+    "player_fingerprint": "c3412da25cfd",
+    "solved": {
+      "sports_fan": 8,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 8
+    },
+    "verdict": {
+      "sports_fan": "too easy",
+      "entertainment_fan": "too easy",
+      "current_affairs_fan": "too easy"
+    },
+    "outside_band": 1.6666666666666667,
+    "word_mix_used": "6 open, 2 closed",
+    "diagnosis": "The puzzle was far too easy because the answers relied on ordinary vocabulary and general knowledge rather than specific story details.",
+    "changes": {
+      "target_mix": {
+        "before": "6 open clues, 2 closed clues",
+        "after": "1 open clues, 7 closed clues"
+      },
+      "solve_rates": {
+        "own/open": [
+          0.9,
+          0.96
+        ],
+        "own/closed": [
+          0.7,
+          0.8
+        ],
+        "other/open": [
+          0.7,
+          0.93
+        ],
+        "other/closed": [
+          0.3,
+          0.53
+        ]
+      },
+      "lessons_added": [
+        "Select answers that are specific proper nouns or distinctive terms rather than ordinary, guessable dictionary words.",
+        "Anchor clues to specific, checkable story details (who, what, where) found in the text to prevent easy guessing.",
+        "Ensure every clue points to a single definitive answer without ambiguity or vagueness.",
+        "Require precise article details for closed clues so they cannot be solved from headlines alone."
+      ],
+      "lessons_removed": []
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-24",
+    "player_fingerprint": "c3412da25cfd",
+    "solved": {
+      "sports_fan": 3,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 3
+    },
+    "verdict": {
+      "sports_fan": "too hard",
+      "entertainment_fan": "on target",
+      "current_affairs_fan": "too hard"
+    },
+    "outside_band": 1.3333333333333333,
+    "word_mix_used": "1 open, 7 closed",
+    "diagnosis": "Entertainment hit the target, but sports and current affairs fans found the puzzle too hard because closed clues lacked sufficiently recognizable article details.",
+    "changes": {
+      "target_mix": {
+        "before": "1 open clues, 7 closed clues",
+        "after": "4 open clues, 4 closed clues"
+      },
+      "solve_rates": {
+        "own/closed": [
+          0.8,
+          0.9
+        ],
+        "other/closed": [
+          0.53,
+          0.26
+        ]
+      },
+      "lessons_added": [
+        "Anchor clues to specific, checkable story details (who, what, where) found in the text.",
+        "Incorporate a concrete, recognizable detail from the article for closed clues to maintain accessibility when topics prove too difficult."
+      ],
+      "lessons_removed": [
+        "Anchor clues to specific, checkable story details (who, what, where) found in the text to prevent easy guessing.",
+        "Require precise article details for closed clues so they cannot be solved from headlines alone."
+      ]
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-25",
+    "player_fingerprint": "c3412da25cfd",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 7
+    },
+    "verdict": {
+      "sports_fan": "too easy",
+      "entertainment_fan": "on target",
+      "current_affairs_fan": "too easy"
+    },
+    "outside_band": 0.6666666666666666,
+    "word_mix_used": "5 open, 3 closed",
+    "diagnosis": "Two players scored 7/8 because too many clues and answers were overly guessable across topics, exceeding the 5-6 target range.",
+    "changes": {
+      "target_mix": {
+        "before": "4 open clues, 4 closed clues",
+        "after": "3 open clues, 5 closed clues"
+      },
+      "solve_rates": {
+        "own/open": [
+          0.96,
+          0.97
+        ],
+        "own/closed": [
+          0.9,
+          0.91
+        ],
+        "other/open": [
+          0.92,
+          0.95
+        ],
+        "other/closed": [
+          0.26,
+          0.28
+        ]
+      },
+      "lessons_added": [
+        "Anchor clues to specific, checkable story details (who, what, where) to prevent universal guessing.",
+        "Incorporate a concrete, recognizable detail from the article for closed clues to maintain appropriate difficulty."
+      ],
+      "lessons_removed": [
+        "Anchor clues to specific, checkable story details (who, what, where) found in the text.",
+        "Incorporate a concrete, recognizable detail from the article for closed clues to maintain accessibility when topics prove too difficult."
+      ]
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-26",
+    "player_fingerprint": "c3412da25cfd",
+    "solved": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "verdict": {
+      "sports_fan": "too easy",
+      "entertainment_fan": "on target",
+      "current_affairs_fan": "on target"
+    },
+    "outside_band": 0.3333333333333333,
+    "word_mix_used": "5 open, 3 closed",
+    "diagnosis": "Closed clues required better calibration: one was easily solved by non-readers, while another suffered ambiguity regarding name formats, producing a plausible wrong guess.",
+    "changes": {
+      "target_mix": {
+        "before": "3 open clues, 5 closed clues",
+        "after": "3 open clues, 5 closed clues"
+      },
+      "solve_rates": {
+        "own/open": [
+          0.97,
+          0.98
+        ],
+        "own/closed": [
+          0.91,
+          0.85
+        ],
+        "other/open": [
+          0.95,
+          0.96
+        ],
+        "other/closed": [
+          0.28,
+          0.3
+        ]
+      },
+      "lessons_added": [
+        "Anchor closed clues to exclusive story details so they cannot be solved by non-readers without accessing the full article.",
+        "Specify exact naming conventions in clues (such as distinguishing full names from surnames) to eliminate ambiguity when a wrong guess also fits the role.",
+        "Ensure every clue points to a single definitive answer without ambiguity, vagueness, or multiple valid fits."
+      ],
+      "lessons_removed": [
+        "Anchor clues to specific, checkable story details (who, what, where) to prevent universal guessing.",
+        "Ensure every clue points to a single definitive answer without ambiguity or vagueness."
+      ]
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-27",
+    "player_fingerprint": "c3412da25cfd",
+    "solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "verdict": {
+      "sports_fan": "on target",
+      "entertainment_fan": "on target",
+      "current_affairs_fan": "on target"
+    },
+    "outside_band": 0.0,
+    "word_mix_used": "4 open, 4 closed",
+    "diagnosis": "Topic-specific closed clues successfully targeted their respective readers, but one closed clue leaked to non-readers because its details were exposed in the headlines.",
+    "changes": {
+      "target_mix": {
+        "before": "3 open clues, 5 closed clues",
+        "after": "4 open clues, 4 closed clues"
+      },
+      "solve_rates": {
+        "own/closed": [
+          0.85,
+          0.88
+        ],
+        "other/open": [
+          0.96,
+          0.93
+        ],
+        "other/closed": [
+          0.3,
+          0.28
+        ]
+      },
+      "lessons_added": [],
+      "lessons_removed": []
+    }
+  }
+]

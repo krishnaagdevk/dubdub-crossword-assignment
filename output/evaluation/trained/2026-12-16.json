@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-16",
+  "news_date": "2026-12-16",
+  "grid": [
+    "#D####G##",
+    "META##O#S",
+    "#N#S##T#K",
+    "#V#L##Y#Y",
+    "MEGASPEED",
+    "#R#N####A",
+    "####GOLAN",
+    "########C",
+    "#ALBANESE"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "DENVER",
+      "clue": "NWSL club previously coached by Nick Cushing before joining Arsenal.",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GOTYE",
+      "clue": "Musician sued Doechii over the unauthorized sampling of his 2011 hit.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Doechii blames record label for uncleared Gotye sample amid $10m lawsuit",
+        "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "META",
+      "clue": "Tech firm that planned to slice book spines and scan millions of volumes for AI.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "ASLAN",
+      "clue": "Narnia character voiced by Meryl Streep in Greta Gerwig's forthcoming screen adaptation.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SKYDANCE",
+      "clue": "US giant that completed an £83bn takeover of Warner Bros Discovery.",
+      "topic": "sports",
+      "source": {
+        "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
+        "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MEGASPEED",
+      "clue": "Firm accused of diverting chips to China, headed by Alice Huang.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "GOLAN",
+      "clue": "New Israeli security minister vowing to reform detention prison conditions.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israel’s new security minister vows prison reforms amid scabies outbreak",
+        "url": "https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "ALBANESE",
+      "clue": "Australian prime minister criticized by the Temper Trap over an unauthorized song use.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+        "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "META"
+        },
+        {
+          "word": "4D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "1D",
+          "guess": "DENVER"
+        },
+        {
+          "word": "8A",
+          "guess": "ALBANESE"
+        },
+        {
+          "word": "2D",
+          "guess": "GOTYE"
+        },
+        {
+          "word": "5D",
+          "guess": "SKYDANCE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "META"
+        },
+        {
+          "word": "2D",
+          "guess": "GOTYE"
+        },
+        {
+          "word": "1D",
+          "guess": "DENVER"
+        },
+        {
+          "word": "4D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "8A",
+          "guess": "ALBANESE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "META"
+        },
+        {
+          "word": "1D",
+          "guess": "DENVER"
+        },
+        {
+          "word": "8A",
+          "guess": "ALBANESE"
+        },
+        {
+          "word": "7A",
+          "guess": "GOLAN"
+        },
+        {
+          "word": "2D",
+          "guess": "GOTYE"
+        },
+        {
+          "word": "4D",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "6A",
+          "guess": "MEGASPEED"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

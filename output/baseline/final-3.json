@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "CLINT###C",
+    "O####C##O",
+    "FIREWORKS",
+    "F####C##T",
+    "I##S#K###",
+    "N##PITT##",
+    "###R#A###",
+    "#CHEMIST#",
+    "###E#L###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "CLINT",
+      "clue": "Late Hollywood icon who kept the western genre afloat through his career.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Good, the Bad and the Ugly to You Deserve Each Other: the seven best films to watch on TV this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-seven-best-films-to-watch-on-tv-this-week",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "COFFIN",
+      "clue": "Customised container contestants are invited to climb into by Claudia Winkleman.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Traitors review – the nation’s favourite bloodsport is back ... and someone’s dropped a Richard E Grant",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-traitors-review-bbc-season-5",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "COST",
+      "clue": "Financial or cancellation toll counted after Cheltenham was flooded.",
+      "topic": "sports",
+      "source": {
+        "title": "Cheltenham left to count cost after sell-out New Year’s Day meeting abandoned",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/cheltenham-horse-racing-abandonment",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "COCKTAIL",
+      "clue": "Beverage poured or joked about using a pickled appendage.",
+      "topic": "sports",
+      "source": {
+        "title": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
+        "url": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "FIREWORKS",
+      "clue": "Explosive pyrotechnic displays featured at a secret wedding celebration.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "SPREE",
+      "clue": "Sudden buying or hiring binge funded by a massive political donation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "PITT",
+      "clue": "HBO medical drama featuring Dr Robby returning for its third season.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Pitt to The Wanted Man: the seven best shows to stream this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-seven-best-shows-to-stream-this-week",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "CHEMIST",
+      "clue": "Retail warehouse brand that revealed customer data was stolen.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+        "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "COCKTAIL"
+        },
+        {
+          "word": "2D",
+          "guess": "COST"
+        },
+        {
+          "word": "7A",
+          "guess": "CHEMIST"
+        },
+        {
+          "word": "5D",
+          "guess": "SPREE"
+        },
+        {
+          "word": "6A",
+          "guess": "PITT"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": "FIREWORKS"
+        },
+        {
+          "word": "1D",
+          "guess": "COFFIN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "PITT"
+        },
+        {
+          "word": "5D",
+          "guess": "SPREE"
+        },
+        {
+          "word": "2D",
+          "guess": "COST"
+        },
+        {
+          "word": "1D",
+          "guess": "COFFIN"
+        },
+        {
+          "word": "1A",
+          "guess": "CLINT"
+        },
+        {
+          "word": "7A",
+          "guess": "CHEMIST"
+        },
+        {
+          "word": "3D",
+          "guess": "COCKTAIL"
+        },
+        {
+          "word": "4A",
+          "guess": "FIREWORKS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "FIREWORKS"
+        },
+        {
+          "word": "2D",
+          "guess": "COST"
+        },
+        {
+          "word": "5D",
+          "guess": "SPREE"
+        },
+        {
+          "word": "6A",
+          "guess": "PITT"
+        },
+        {
+          "word": "7A",
+          "guess": "CHEMIST"
+        },
+        {
+          "word": "1D",
+          "guess": "COFFIN"
+        },
+        {
+          "word": "3D",
+          "guess": "COCKTAIL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

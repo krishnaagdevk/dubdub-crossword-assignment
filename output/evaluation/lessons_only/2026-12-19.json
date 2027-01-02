@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "lessons_only-2026-12-19",
+  "news_date": "2026-12-19",
+  "grid": [
+    "####S####",
+    "H#ASOS###",
+    "O#D#P####",
+    "L#E#H####",
+    "MALKOVICH",
+    "E#A#S#B#U",
+    "S#I###R#L",
+    "##D#SEOUL",
+    "##E###X##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SOPHOS",
+      "clue": "Cybersecurity company employing ethical hacker Nate Drier.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "HOLMES",
+      "clue": "Disgraced tech founder whose documentary success preceded a prison conviction appeal.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
+        "url": "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "ASOS",
+      "clue": "Fashion retailer investigated for introducing AI-generated models on its site.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "ADELAIDE",
+      "clue": "Australian oval venue where cricketer Travis Head scored a fifth successive Test century.",
+      "topic": "sports",
+      "source": {
+        "title": "Travis Head reigns supreme in Adelaide but natural home remains up for debate",
+        "url": "https://www.theguardian.com/sport/2026/dec/19/travis-head-adelaide-oval-centuries-australia-opener-batting-order",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MALKOVICH",
+      "clue": "Actor who needs to win the best actor Oscar for Wild Horse Nine, per the Guide.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Guide #274: Cringe comedy, drum’n’bass revival and controversial fiction – our picks of 2026’s best culture",
+        "url": "https://www.theguardian.com/culture/2026/dec/17/cringe-comedy-drumnbass-revival-and-controversial-fiction-our-picks-of-2026s-best-culture",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "IBROX",
+      "clue": "Glasgow stadium visited by Hearts for a Scottish football fixture.",
+      "topic": "sports",
+      "source": {
+        "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm ",
+        "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "HULL",
+      "clue": "English football club that suffered a 2-0 defeat against Manchester City.",
+      "topic": "sports",
+      "source": {
+        "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
+        "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "SEOUL",
+      "clue": "South Korean capital where president Lee Jae Myung met Donald Trump.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced ",
+        "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "6D",
+          "guess": "HULL"
+        },
+        {
+          "word": "5D",
+          "guess": "IBROX"
+        },
+        {
+          "word": "7A",
+          "guess": "SEOUL"
+        },
+        {
+          "word": "2D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "3D",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "4A",
+          "guess": "MALKOVICH"
+        },
+        {
+          "word": "6D",
+          "guess": "HULL"
+        },
+        {
+          "word": "5D",
+          "guess": "IBROX"
+        },
+        {
+          "word": "7A",
+          "guess": "SEOUL"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SOPHOS"
+        },
+        {
+          "word": "3A",
+          "guess": "ASOS"
+        },
+        {
+          "word": "3D",
+          "guess": "ADELAIDE"
+        },
+        {
+          "word": "2D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "7A",
+          "guess": "SEOUL"
+        },
+        {
+          "word": "5D",
+          "guess": "IBROX"
+        },
+        {
+          "word": "6D",
+          "guess": "HULL"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

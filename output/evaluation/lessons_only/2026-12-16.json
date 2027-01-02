@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "lessons_only-2026-12-16",
+  "news_date": "2026-12-16",
+  "grid": [
+    "####ASLAN",
+    "H##F###R#",
+    "U##C#V#S#",
+    "ALBANESE#",
+    "N####L#N#",
+    "GIBRALTAR",
+    "###O#U#L#",
+    "###O#M###",
+    "###T#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "ASLAN",
+      "clue": "Narnia lion whose voice in a new adaptation is played by Meryl Streep",
+      "topic": "entertainment",
+      "source": {
+        "title": "The lion, the witch and the Woodbines: why does Meryl Streep’s Aslan sound like she’s on 60 a day?",
+        "url": "https://www.theguardian.com/film/2026/dec/16/the-magicians-nephew-meryl-streep-voice-aslan-lion-the-witch-and-the-wardobe",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ARSENAL",
+      "clue": "Mikel Arteta's club that won the 2025-26 Premier League despite topping the injury table.",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
+        "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "HUANG",
+      "clue": "Surname of Nvidia's chief executive who faced questions over foreign national relationships.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "FCA",
+      "clue": "Financial watchdog whose CEO faced pressure after a £9.1bn car loan data blunder.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "FCA chair backs chief executive after shock cancellation of £9.1bn compensation scheme",
+        "url": "https://www.theguardian.com/business/2026/dec/16/fca-chair-backs-chief-executive-data-error-leads-to-shock-cancellation-of-91bn-compensation-scheme",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "VELLUM",
+      "clue": "Codename for Meta's scrapped project to buy and destroy millions of printed books.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ALBANESE",
+      "clue": "Australian prime minister whose social media post used a rock band's song",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+        "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "GIBRALTAR",
+      "clue": "The racehorse whose 2002 co-ownership feud still haunts Manchester United fans.",
+      "topic": "sports",
+      "source": {
+        "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
+        "url": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "ROOT",
+      "clue": "Test skipper who noted Sonny Baker wears his emotions on his sleeve.",
+      "topic": "sports",
+      "source": {
+        "title": "Fast-rising Sonny Baker becomes IPL’s most expensive England player",
+        "url": "https://www.theguardian.com/sport/2026/dec/16/england-sonny-baker-signed-delhi-capitals-ipl-auction-cricket",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "2D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "8D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "4D",
+          "guess": "FCA"
+        },
+        {
+          "word": "7A",
+          "guess": "GIBRALTAR"
+        },
+        {
+          "word": "6A",
+          "guess": "ALBANESE"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "2D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "4D",
+          "guess": "FCA"
+        },
+        {
+          "word": "6A",
+          "guess": "ALBANESE"
+        },
+        {
+          "word": "7A",
+          "guess": "GIBRALTAR"
+        },
+        {
+          "word": "8D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ASLAN"
+        },
+        {
+          "word": "2D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3D",
+          "guess": "HUANG"
+        },
+        {
+          "word": "4D",
+          "guess": "FCA"
+        },
+        {
+          "word": "5D",
+          "guess": "VELLUM"
+        },
+        {
+          "word": "6A",
+          "guess": "ALBANESE"
+        },
+        {
+          "word": "7A",
+          "guess": "GIBRALTAR"
+        },
+        {
+          "word": "8D",
+          "guess": "ROOT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

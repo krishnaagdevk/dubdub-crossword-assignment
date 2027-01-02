@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2026-12-19",
+  "news_date": "2026-12-19",
+  "grid": [
+    "###B#####",
+    "ASHES####",
+    "#H#H#D###",
+    "DETERRENT",
+    "#E#A#O##U",
+    "#N#DONG#R",
+    "###I#E##N",
+    "###N####E",
+    "RANGERS#R"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "BEHEADING",
+      "clue": "Kit Harington's grim execution scene in a literary adaptation.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Could this guillotine still kill?’ Kit Harington on his wigged-up beheading for a steamy A Tale of Two Cities",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "ASHES",
+      "clue": "Historic cricket series where Head scored an unbeaten 142.",
+      "topic": "sports",
+      "source": {
+        "title": "Travis Head reigns supreme in Adelaide but natural home remains up for debate",
+        "url": "https://www.theguardian.com/sport/2026/dec/19/travis-head-adelaide-oval-centuries-australia-opener-batting-order",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "SHEEN",
+      "clue": "Welsh actor launching a new theatre project in Wales.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: can Michael Sheen pull off his big theatre project?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/tv-tonight-can-michael-sheen-pull-off-his-big-theatre-project",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "DRONE",
+      "clue": "Unmanned aerial vehicle carrying explosives.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+        "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "DETERRENT",
+      "clue": "Military measure discouraging an adversary's attack.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced ",
+        "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "TURNER",
+      "clue": "New England Revolution goalkeeper who made brilliant saves.",
+      "topic": "sports",
+      "source": {
+        "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+        "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "DONG",
+      "clue": "Sophie Duker's upcoming novel about gender and power imbalances.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Predators, power trips – and pushing back: the women in comedy changing an industry in crisis",
+        "url": "https://www.theguardian.com/culture/2026/dec/19/women-in-comedy-changing-industry-crisis",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "RANGERS",
+      "clue": "Scottish club that revelled in lifting the League Cup.",
+      "topic": "sports",
+      "source": {
+        "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm ",
+        "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "8A",
+          "guess": "RANGERS"
+        },
+        {
+          "word": "6D",
+          "guess": "TURNER"
+        },
+        {
+          "word": "1D",
+          "guess": "BEHEADING"
+        },
+        {
+          "word": "3D",
+          "guess": "SHEEN"
+        },
+        {
+          "word": "5A",
+          "guess": "DETERRENT"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "SHEEN"
+        },
+        {
+          "word": "7A",
+          "guess": "DONG"
+        },
+        {
+          "word": "1D",
+          "guess": "BEHEADING"
+        },
+        {
+          "word": "2A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "5A",
+          "guess": "DETERRENT"
+        },
+        {
+          "word": "8A",
+          "guess": "RANGERS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "DETERRENT"
+        },
+        {
+          "word": "3D",
+          "guess": "SHEEN"
+        },
+        {
+          "word": "2A",
+          "guess": "ASHES"
+        },
+        {
+          "word": "1D",
+          "guess": "BEHEADING"
+        },
+        {
+          "word": "4D",
+          "guess": "DRONE"
+        },
+        {
+          "word": "8A",
+          "guess": "RANGERS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

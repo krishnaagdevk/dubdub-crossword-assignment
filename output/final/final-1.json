@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##C#EFIRA",
+    "##L##E###",
+    "##A##R##L",
+    "LOUGHNANE",
+    "##D##A##O",
+    "#LEBANON#",
+    "###R#D###",
+    "##MUSETTI",
+    "###T#S###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CLAUDE",
+      "clue": "AI assistant deployed by Iranian activists on Telegram.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI agents could be tasked with running disinformation drives, experts warn",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "EFIRA",
+      "clue": "French cinema star who won best actress at Cannes for 'All of a Sudden'.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I like taking risks. I’m not scared at all’: Virginie Efira on sex scenes, insecurity and learning Japanese",
+        "url": "https://www.theguardian.com/film/2026/dec/30/i-like-taking-risks-im-not-scared-at-all-virginie-efira-on-sex-scenes-insecurity-and-learning-japanese",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "FERNANDES",
+      "clue": "Manchester United captain who praised Marcus Rashford for playing with joy.",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "LEO",
+      "clue": "Pope who called for sincere dialogue after a Havana strike.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+        "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "LOUGHNANE",
+      "clue": "Jockey who surpassed AP McCoy’s calendar year record with four winners.",
+      "topic": "sports",
+      "source": {
+        "title": "Billy Loughnane blasts past AP McCoy’s riding record with four-timer at Newcastle",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/billy-loughnane-blasts-past-ap-mccoy-riding-record-newcastle-horse-racing",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "LEBANON",
+      "clue": "Nation where digital creators turn capital streets into nightmares.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Lebanon’s video game developers on a quest to remake their country",
+        "url": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 4,
+      "answer": "BRUT",
+      "clue": "Fragrance that instantly triggers nostalgic memories for reader Karen Connolly.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s a way of life’: after the death of DJ Russ Winstanley, readers remember the northern soul scene",
+        "url": "https://www.theguardian.com/music/2026/dec/30/readers-wigan-northern-soul-scene",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "MUSETTI",
+      "clue": "Surname of the player photographed by Alessandro Garofalo in Bologna.",
+      "topic": "sports",
+      "source": {
+        "title": "The best sports photos of 2026 and the stories behind them",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LEO"
+        },
+        {
+          "word": "5A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "8A",
+          "guess": "MUSETTI"
+        },
+        {
+          "word": "3D",
+          "guess": "FERNANDES"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "6A",
+          "guess": "LEBANON"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "LEO"
+        },
+        {
+          "word": "2A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "3D",
+          "guess": "FERNANDES"
+        },
+        {
+          "word": "5A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "7D",
+          "guess": "BRUT"
+        },
+        {
+          "word": "6A",
+          "guess": "LEBANON"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "CLAUDE"
+        },
+        {
+          "word": "4D",
+          "guess": "LEO"
+        },
+        {
+          "word": "3D",
+          "guess": "FERNANDES"
+        },
+        {
+          "word": "5A",
+          "guess": "LOUGHNANE"
+        },
+        {
+          "word": "6A",
+          "guess": "LEBANON"
+        },
+        {
+          "word": "2A",
+          "guess": "EFIRA"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

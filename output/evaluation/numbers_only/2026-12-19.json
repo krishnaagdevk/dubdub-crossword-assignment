@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "numbers_only-2026-12-19",
+  "news_date": "2026-12-19",
+  "grid": [
+    "#LABORDA#",
+    "###A####P",
+    "W##I####O",
+    "A##L####L",
+    "LIVERPOOL",
+    "T##Y#A#F#",
+    "E##S#F#C#",
+    "R####O#O#",
+    "SOPHOS#M#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "LABORDA",
+      "clue": "Unlikely championship hero whose substitute appearance topped the Whitecaps' night.",
+      "topic": "sports",
+      "source": {
+        "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+        "url": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "BAILEYS",
+      "clue": "Sweet alcoholic drink featured in a viral Nollywood sketch spoof.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar – and now he’s a troll ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "POLL",
+      "clue": "Survey in which Ukraine's former military chief topped public trust.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+        "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "WALTERS",
+      "clue": "Actor who criticized the Samaritans over planned branch closures.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Julie Walters criticises Samaritans’ decision to close 100 branches",
+        "url": "https://www.theguardian.com/culture/2026/dec/19/julie-walters-criticises-samaritans-decision-to-close-100-branches",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "LIVERPOOL",
+      "clue": "Premier League club where Cody Gakpo struck twice to secure victory.",
+      "topic": "sports",
+      "source": {
+        "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+        "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "PAFOS",
+      "clue": "Cypriot opponent beaten by Hearts in a gutsy European Conference League tie.",
+      "topic": "sports",
+      "source": {
+        "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm ",
+        "url": "https://www.theguardian.com/football/2026/dec/19/hearts-free-hit-rangers-tony-bloom",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "OFCOM",
+      "clue": "Media regulator whose guidance on reality shows was strengthened.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Married at First Sight UK contestants demand wider investigation into show’s welfare",
+        "url": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SOPHOS",
+      "clue": "Cybersecurity company whose ethical hackers tested autonomous attack tools.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "1A",
+          "guess": "LABORDA"
+        },
+        {
+          "word": "6D",
+          "guess": "PAFOS"
+        },
+        {
+          "word": "3D",
+          "guess": "POLL"
+        },
+        {
+          "word": "4D",
+          "guess": "WALTERS"
+        },
+        {
+          "word": "2D",
+          "guess": "BAILEYS"
+        },
+        {
+          "word": "7D",
+          "guess": "OFCOM"
+        },
+        {
+          "word": "8A",
+          "guess": "SOPHOS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "BAILEYS"
+        },
+        {
+          "word": "4D",
+          "guess": "WALTERS"
+        },
+        {
+          "word": "5A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "7D",
+          "guess": "OFCOM"
+        },
+        {
+          "word": "3D",
+          "guess": "POLL"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "PAFOS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "WALTERS"
+        },
+        {
+          "word": "8A",
+          "guess": "SOPHOS"
+        },
+        {
+          "word": "3D",
+          "guess": "POLL"
+        },
+        {
+          "word": "5A",
+          "guess": "LIVERPOOL"
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": "PAFOS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

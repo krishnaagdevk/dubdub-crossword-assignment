@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-30",
+  "grid": [
+    "####T####",
+    "TRADE###C",
+    "E###S###U",
+    "NIGHTCLUB",
+    "N####O##A",
+    "I####M###",
+    "SPANIELS#",
+    "#####D###",
+    "###JOY###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "TEST",
+      "clue": "Longest format of international cricket played over five days.",
+      "topic": "sports",
+      "source": {
+        "title": "There is a sense of Australian cricket falling apart after miserable year to forget",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-cricket-analysis",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "TRADE",
+      "clue": "Exchange of players between sports franchises.",
+      "topic": "sports",
+      "source": {
+        "title": "Who is to blame for the Cowboys’ disastrous season? All roads lead to Jerry Jones",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/dallas-cowboys-disaster-season-blame-jerry-jones-dak-prescott",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "TENNIS",
+      "clue": "Racquet sport featured in a reflection photo shot in Bologna.",
+      "topic": "sports",
+      "source": {
+        "title": "The best sports photos of 2026 and the stories behind them",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CUBA",
+      "clue": "Caribbean island nation targeted by a US military strike.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US isolated as UN security council members condemn attack on Cuba",
+        "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "NIGHTCLUB",
+      "clue": "Wigan venue that attracted over 4 million soul fans.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Russ Winstanley, pioneering northern soul DJ, dies aged 74",
+        "url": "https://www.theguardian.com/music/2026/dec/30/russ-winstanley-pioneering-northern-soul-dj-wigan-casino-dies",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "COMEDY",
+      "clue": "Film genre of The Invite in which Seth Rogen stars.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "SPANIELS",
+      "clue": "Most of the 84 dogs rescued from horrific conditions in Yorkshire.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’ ",
+        "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "JOY",
+      "clue": "Pure happiness and delight felt while playing a sport.",
+      "topic": "sports",
+      "source": {
+        "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+        "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "JOY"
+        },
+        {
+          "word": "1D",
+          "guess": "TEST"
+        },
+        {
+          "word": "2A",
+          "guess": "TRADE"
+        },
+        {
+          "word": "2D",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "4A",
+          "guess": "NIGHTCLUB"
+        },
+        {
+          "word": "5D",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "6A",
+          "guess": "SHELTERS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "JOY"
+        },
+        {
+          "word": "5D",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "1D",
+          "guess": "TEST"
+        },
+        {
+          "word": "2A",
+          "guess": "TRADE"
+        },
+        {
+          "word": "2D",
+          "guess": "TENNIS"
+        },
+        {
+          "word": "4A",
+          "guess": "NIGHTCLUB"
+        },
+        {
+          "word": "6A",
+          "guess": "SPANIELS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "JOY"
+        },
+        {
+          "word": "6A",
+          "guess": "SPANIELS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "COMEDY"
+        },
+        {
+          "word": "2A",
+          "guess": "TRADE"
+        },
+        {
+          "word": "4A",
+          "guess": "WIGANCLUB"
+        },
+        {
+          "word": "2D",
+          "guess": "TENNIS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

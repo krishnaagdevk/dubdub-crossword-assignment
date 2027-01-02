@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "trained-2026-12-19",
+  "news_date": "2026-12-19",
+  "grid": [
+    "#########",
+    "##C##ASOS",
+    "##O#####E",
+    "HARINGTON",
+    "O#N##L##A",
+    "LEIPZIG#T",
+    "M#S##N##E",
+    "E#H##D###",
+    "S###GAKPO"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "CORNISH",
+      "clue": "Former chief executive of Middlesex CCC found guilty of improper conduct.",
+      "topic": "sports",
+      "source": {
+        "title": "Former Middlesex CCC chief fined for saying female employee had ‘a big bum’",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/former-middlesex-ccc-chief-andrew-cornish-fined-for-saying-female-employee-had-big-bum",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "ASOS",
+      "clue": "Fashion retailer criticized for introducing AI-generated models on its website.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+        "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SENATE",
+      "clue": "Elected upper chamber proposed by Andy Burnham to replace the House of Lords.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+        "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "HARINGTON",
+      "clue": "Actor who discussed putting his head in a guillotine for a Charles Dickens adaptation",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Could this guillotine still kill?’ Kit Harington on his wigged-up beheading for a steamy A Tale of Two Cities",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/kit-harington-tv-a-tale-of-two-cities-interview",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "HOLMES",
+      "clue": "Disgraced tech founder seeking to vacate her fraud conviction in a recent legal filing",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elizabeth Holmes is attempting to take back control. Is You Can See Everything the reason?",
+        "url": "https://www.theguardian.com/film/2026/dec/19/elizabeth-holmes-conviction-you-can-see-everything",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "GLINDA",
+      "clue": "Character played by Cynthia Erivo in SNL UK's spoof of Nollywood titled Nigerian Wicked",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Oi, wizard!’ Nigerian Wicked made SNL UK’s Hammed Animashaun a superstar – and now he’s a troll ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/19/hammed-animashaun-interview-snl-uk",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "LEIPZIG",
+      "clue": "European aviation hub targeted by covert sabotage operations in recent months.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+        "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+        "published_date": "2026-12-19"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "GAKPO",
+      "clue": "Liverpool forward who scored twice to defeat Tottenham at Anfield.",
+      "topic": "sports",
+      "source": {
+        "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
+        "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+        "published_date": "2026-12-19"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "GAKPO"
+        },
+        {
+          "word": "1D",
+          "guess": "CORNISH"
+        },
+        {
+          "word": "4A",
+          "guess": "HARINGTON"
+        },
+        {
+          "word": "4D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "3D",
+          "guess": "SENATE"
+        },
+        {
+          "word": "2A",
+          "guess": "ASOS"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "HARINGTON"
+        },
+        {
+          "word": "4D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "5D",
+          "guess": "GLINDA"
+        },
+        {
+          "word": "7A",
+          "guess": "GAKPO"
+        },
+        {
+          "word": "3D",
+          "guess": "SENATE"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "LEIPZIG"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "ASOS"
+        },
+        {
+          "word": "3D",
+          "guess": "SENATE"
+        },
+        {
+          "word": "4A",
+          "guess": "HARINGTON"
+        },
+        {
+          "word": "4D",
+          "guess": "HOLMES"
+        },
+        {
+          "word": "7A",
+          "guess": "GAKPO"
+        },
+        {
+          "word": "6A",
+          "guess": "LEIPZIG"
+        },
+        {
+          "word": "5D",
+          "guess": "GLINDA"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "numbers_only-2026-12-18",
+  "news_date": "2026-12-18",
+  "grid": [
+    "COMA#B#D#",
+    "###R#U#H#",
+    "TOTTENHAM",
+    "###E#D#B#",
+    "C##T#E#I#",
+    "H#GANSU##",
+    "E####R###",
+    "S####A###",
+    "SUMMIT###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "COMA",
+      "clue": "1978 medical thriller film starring Geneviève Bujold as a surgical resident.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+        "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "ARTETA",
+      "clue": "Arsenal manager who backed Pochettino to steer United away from relegation trouble.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
+        "url": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "BUNDESRAT",
+      "clue": "Federal legislative body where states debated whether to outlaw political extremists.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "German states appoint working group to examine possible AfD ban",
+        "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "DHABI",
+      "clue": "Middle Eastern emirate hosting a newly opened $1bn Guggenheim museum branch.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TOTTENHAM",
+      "clue": "Premier League club Pochettino managed during a period without spending on transfers.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Pochettino denies United must spend big and backs Rashford",
+        "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-news-manchester-united-city",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "CHESS",
+      "clue": "Board game featuring tournaments in Hastings and Buenos Aires.",
+      "topic": "sports",
+      "source": {
+        "title": "Hastings international chess tournament assembles strong field as it celebrates 100th edition",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/hastings-international-chess-tournament-strong-field-100th-edition",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "GANSU",
+      "clue": "Chinese province where a magnitude 5.8 earthquake struck.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+        "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "SUMMIT",
+      "clue": "NWSL club whose release clause was paid to get Cushing.",
+      "topic": "sports",
+      "source": {
+        "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "COMA"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "5A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "6D",
+          "guess": "CHESS"
+        },
+        {
+          "word": "3D",
+          "guess": "BUNDESTAG"
+        },
+        {
+          "word": "8A",
+          "guess": "SUMMIT"
+        },
+        {
+          "word": "7A",
+          "guess": "GANSU"
+        },
+        {
+          "word": "4D",
+          "guess": "DHABI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "COMA"
+        },
+        {
+          "word": "6D",
+          "guess": "CHESS"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "8A",
+          "guess": "SPIRIT"
+        },
+        {
+          "word": "5A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "3D",
+          "guess": "BUNDESRAT"
+        },
+        {
+          "word": "7A",
+          "guess": "GANSU"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "COMA"
+        },
+        {
+          "word": "6D",
+          "guess": "CHESS"
+        },
+        {
+          "word": "7A",
+          "guess": "GANSU"
+        },
+        {
+          "word": "2D",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "3D",
+          "guess": "BUNDESRAT"
+        },
+        {
+          "word": "5A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "SPIRIT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

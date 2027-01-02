@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "numbers_only-2026-12-16",
+  "news_date": "2026-12-16",
+  "grid": [
+    "####S#M##",
+    "####U#I##",
+    "#NVIDIA##",
+    "##E#A#M##",
+    "T#L#N#I#G",
+    "A#L#####O",
+    "BLUEPRINT",
+    "L#M#####Y",
+    "E##INVITE"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SUDAN",
+      "clue": "African nation whose civil war involves international arms disputes.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UN likely to appoint first caretaker secretary general in 65 years as security council remains deadlocked",
+        "url": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "MIAMI",
+      "clue": "Florida city where the G20 meeting and discussions with tech CEOs took place.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+        "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "NVIDIA",
+      "clue": "Major AI chipmaker whose CEO faced intense leadership scrutiny.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/nvidia-jensen-huang-admits-more-affairs-foreign-nationals-reports",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "VELLUM",
+      "clue": "Historic writing material inspiring a tech scanning initiative.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Meta planned to scan and destroy books to train AI systems, documents show",
+        "url": "https://www.theguardian.com/technology/2026/dec/16/meta-planned-to-scan-and-destroy-books-to-train-ai-systems-documents-show",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "TABLE",
+      "clue": "Standings list topped by Arsenal for injuries during their winning season.",
+      "topic": "sports",
+      "source": {
+        "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
+        "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "GOTYE",
+      "clue": "Musician who sued Doechii over an unapproved sample of his hit song.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Doechii blames record label for uncleared Gotye sample amid $10m lawsuit",
+        "url": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BLUEPRINT",
+      "clue": "Newcastle's master plan intended to turn the city into a successful regional hub.",
+      "topic": "sports",
+      "source": {
+        "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
+        "url": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
+        "published_date": "2026-12-16"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "INVITE",
+      "clue": "Olivia Wilde-directed couples-night-gone-wrong comedy film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best movies of 2026 in the US: No 3 – The Invite",
+        "url": "https://www.theguardian.com/film/2026/dec/16/best-movies-of-2026-in-the-us-no-3-the-invite",
+        "published_date": "2026-12-16"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "6D",
+          "guess": "GOTYE"
+        },
+        {
+          "word": "5D",
+          "guess": "TABLE"
+        },
+        {
+          "word": "7A",
+          "guess": "BLUEPRINT"
+        },
+        {
+          "word": "8A",
+          "guess": "INVITE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "VELLUM"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "INVITE"
+        },
+        {
+          "word": "6D",
+          "guess": "GOTYE"
+        },
+        {
+          "word": "2D",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "3A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "5D",
+          "guess": "TABLE"
+        },
+        {
+          "word": "7A",
+          "guess": "BLUEPRINT"
+        },
+        {
+          "word": "4D",
+          "guess": "VELLUM"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "1D",
+          "guess": "SUDAN"
+        },
+        {
+          "word": "2D",
+          "guess": "MIAMI"
+        },
+        {
+          "word": "4D",
+          "guess": "VELLUM"
+        },
+        {
+          "word": "6D",
+          "guess": "GOTYE"
+        },
+        {
+          "word": "5D",
+          "guess": "TABLE"
+        },
+        {
+          "word": "7A",
+          "guess": "BLUEPRINT"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-25",
+  "grid": [
+    "##B##R###",
+    "##R##A##F",
+    "R#I##M##I",
+    "OBSESSION",
+    "W#T###R#L",
+    "L#O###A#A",
+    "A#L#M#O#N",
+    "N###O#L#D",
+    "DEVIGHAT#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "BRISTOL",
+      "clue": "English city whose football club targeted Aaron Ramsey for their head coach vacancy.",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+        "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "RAMS",
+      "clue": "Male sheep observed hoofing each other in a wildlife documentary.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Love Naturally review – Richard Curtis’s animal documentary is tawdry and irritating",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/love-naturally-review-richard-curtis-bill-nighy-animal-documentary-bbc",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "FINLAND",
+      "clue": "Nordic country whose air force intercepted a suspected Russian cruise missile.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "ROWLAND",
+      "clue": "Seven-year-old male lion who escaped his cage after a foggy lorry collision.",
+      "topic": "sports",
+      "source": {
+        "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+        "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "OBSESSION",
+      "clue": "Film title paired with Fatherland in a TV viewing recommendations list.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fatherland to Obsession: the seven best films to watch on TV this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/the-seven-best-films-to-watch-on-tv-this-week",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "IRAOLA",
+      "clue": "Manager who insisted Dominik Szoboszlai still has a place in Liverpool's midfield.",
+      "topic": "sports",
+      "source": {
+        "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+        "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 5,
+      "answer": "MOG",
+      "clue": "Judith Kerr's animated tabby cat who hides in the attic after an accident.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Christmas Day TV: Richard Curtis returns with a new romcom – and the leading lady is a penguin",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/christmas-day-tv-richard-curtis-new-romcom",
+        "published_date": "2026-12-25"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "DEVIGHAT",
+      "clue": "Destroyed Nepali village where flood survivors found no reconstruction work.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+        "url": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+        "published_date": "2026-12-25"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "3D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "4D",
+          "guess": "ROWLAND"
+        },
+        {
+          "word": "5A",
+          "guess": "OBSESSION"
+        },
+        {
+          "word": "6D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMS"
+        },
+        {
+          "word": "7D",
+          "guess": "MOG"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "3D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMS"
+        },
+        {
+          "word": "5A",
+          "guess": "OBSESSION"
+        },
+        {
+          "word": "6D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "7D",
+          "guess": "MOG"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BRISTOL"
+        },
+        {
+          "word": "3D",
+          "guess": "FINLAND"
+        },
+        {
+          "word": "5A",
+          "guess": "OBSESSION"
+        },
+        {
+          "word": "6D",
+          "guess": "IRAOLA"
+        },
+        {
+          "word": "8A",
+          "guess": "DEVIGHAT"
+        },
+        {
+          "word": "2D",
+          "guess": "RAMS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": "MOG"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

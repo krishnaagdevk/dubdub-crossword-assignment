@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "lessons_only-2026-12-18",
+  "news_date": "2026-12-18",
+  "grid": [
+    "#TAUPIN##",
+    "##R##B##G",
+    "NASHVILLE",
+    "##E##Z##H",
+    "##N#BAKER",
+    "##A#####Y",
+    "#FLORIDA#",
+    "#######F#",
+    "#######D#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "TAUPIN",
+      "clue": "Longtime songwriting partner who helped craft a 1973 festive classic.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+        "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "ARSENAL",
+      "clue": "Club that appointed Nick Cushing as its women's head coach until 2029.",
+      "topic": "sports",
+      "source": {
+        "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "IBIZA",
+      "clue": "Spanish island destination of a holiday taken by employees in an alleged tender cartel.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf ",
+        "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "GEHRY",
+      "clue": "Architect surname who designed both the Bilbao and Abu Dhabi Guggenheim museums.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Guggenheim museum lays off dozens in New York, days after opening $1bn Abu Dhabi outpost",
+        "url": "https://www.theguardian.com/culture/2026/dec/18/guggenheim-museum-new-york-layoffs",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "NASHVILLE",
+      "clue": "MLS club whose head coach BJ Callaghan was interviewed by US Soccer.",
+      "topic": "sports",
+      "source": {
+        "title": "USMNT in final stages of hiring Roberto Martínez as next coach",
+        "url": "https://www.theguardian.com/football/2026/dec/18/usmnt-roberto-martinez-coach-hiring",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "BAKER",
+      "clue": "Surname of the 23-year-old bowler who took three wickets against South Africa.",
+      "topic": "sports",
+      "source": {
+        "title": "South Africa admit they were ‘well and truly outplayed’ by Baker and England",
+        "url": "https://www.theguardian.com/sport/2026/dec/18/cricket-first-test-day-two-south-africa-admit-they-were-well-and-truly-outplayed-by-baker-and-england",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "FLORIDA",
+      "clue": "Sunshine State locale swamped by severe storms and stranded vehicles on Route 19.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+        "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+        "published_date": "2026-12-18"
+      }
+    },
+    {
+      "id": "8D",
+      "direction": "down",
+      "row": 7,
+      "col": 8,
+      "answer": "AFD",
+      "clue": "German far-right party whose regional leader sparked a women's shelter funding U-turn.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+        "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+        "published_date": "2026-12-18"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "8D",
+          "guess": "AFD"
+        },
+        {
+          "word": "5A",
+          "guess": "NASHVILLE"
+        },
+        {
+          "word": "6A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "4D",
+          "guess": "GEHRY"
+        },
+        {
+          "word": "3D",
+          "guess": "IBIZA"
+        },
+        {
+          "word": "7A",
+          "guess": "FLORIDA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BERNIE"
+        },
+        {
+          "word": "2D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "3D",
+          "guess": "IBIZA"
+        },
+        {
+          "word": "4D",
+          "guess": "GEHRY"
+        },
+        {
+          "word": "6A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "8D",
+          "guess": "AFD"
+        },
+        {
+          "word": "5A",
+          "guess": "NASHVILLE"
+        },
+        {
+          "word": "7A",
+          "guess": "FLORIDA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "IBIZA"
+        },
+        {
+          "word": "2D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "6A",
+          "guess": "BAKER"
+        },
+        {
+          "word": "1A",
+          "guess": "TAUPIN"
+        },
+        {
+          "word": "8D",
+          "guess": "AFD"
+        },
+        {
+          "word": "7A",
+          "guess": "FLORIDA"
+        },
+        {
+          "word": "4D",
+          "guess": "GEHRY"
+        },
+        {
+          "word": "5A",
+          "guess": "NASHVILLE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-27",
+  "grid": [
+    "B#####F##",
+    "U##BARIC#",
+    "R#F#L#G#D",
+    "N#A#O#H#U",
+    "HARINGTON",
+    "A#A#S#L#N",
+    "M#G#O#A#E",
+    "##E###N##",
+    "####INDIA"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "British prime minister pushing to give Ukraine access to frozen Russian assets.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+        "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "FIGHTLAND",
+      "clue": "Boxing drama executive produced by 50 Cent described as a sluggish trudge.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "BARIC",
+      "clue": "Serbian town devastated by an arms factory explosion earlier this month.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+        "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "ALONSO",
+      "clue": "Chelsea manager who witnessed João Pedro score a hat-trick before suffering an injury.",
+      "topic": "sports",
+      "source": {
+        "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
+        "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "FARAGE",
+      "clue": "Reform UK senior figure whose party promoted dozens of online petitions.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK reported to watchdog amid claims it harvested data from petitions",
+        "url": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "DUNNE",
+      "clue": "Former LSU gymnast and Baywatch star who announced her engagement to Paul Skenes.",
+      "topic": "sports",
+      "source": {
+        "title": "LSU to ‘I do’: Livvy Dunne and MLB star Paul Skenes announce engagement",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/livvy-dunne-paul-skenes-engagement",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "HARINGTON",
+      "clue": "Actor starring alongside Mirren Mack in a fiery television Dickens adaptation.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Mirren Mack and Kit Harington star in a fiery, thrilling Dickens adaptation",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-tonight-mirren-mack-and-kit-harington-star-in-a-fiery-thrilling-dickens-adaptation",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "INDIA",
+      "clue": "Country where ousted Prime Minister Sheikh Hasina has lived in exile.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+        "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "DUNNE"
+        },
+        {
+          "word": "4D",
+          "guess": "ALONSO"
+        },
+        {
+          "word": "7A",
+          "guess": "HARINGTON"
+        },
+        {
+          "word": "1D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "FIGHTLAND"
+        },
+        {
+          "word": "7A",
+          "guess": "HARINGTON"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNNE"
+        },
+        {
+          "word": "1D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "3A",
+          "guess": "BARIC"
+        },
+        {
+          "word": "7A",
+          "guess": "HARINGTON"
+        },
+        {
+          "word": "5D",
+          "guess": "FARAGE"
+        },
+        {
+          "word": "6D",
+          "guess": "DUNNE"
+        },
+        {
+          "word": "8A",
+          "guess": "INDIA"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "S###R###N",
+    "H##LAURIE",
+    "E###D###S",
+    "R#ZHU###T",
+    "P###C###L",
+    "AVALANCHE",
+    "S###N#H##",
+    "###TUXEDO",
+    "######R##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "SHERPAS",
+      "clue": "England bowlers' WhatsApp group set up to discuss batting contributions",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson says ‘there’s a lot more thought’ under new England regime",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/gus-atkinson-england-cricket-mccullum-fleming",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "RADUCANU",
+      "clue": "British star benched by a foot stress fracture before Wimbledon, now in Sydney",
+      "topic": "sports",
+      "source": {
+        "title": "From under 11s to the big time: Emma Raducanu and Arthur Fery’s reunion for Team GB at United Cup",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/from-under-11s-to-the-big-time-emma-raducanu-and-arthur-ferys-reunion-for-team-gb-at-united-cup",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "NESTLE",
+      "clue": "Swiss conglomerate part-owning the UK's largest veterinary group",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Subsidiary of veterinary group ‘unlawfully’ collected direct debits from pet owners, legal filings set out",
+        "url": "https://www.theguardian.com/business/2027/jan/01/subsidiary-of-veterinary-group-unlawfully-collected-direct-debits-from-pet-owners-legal-filings-set-out",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "LAURIE",
+      "clue": "Hugh ___, star of The Wanted Man as betrayed career criminal Felix Carmichael",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Pitt to The Wanted Man: the seven best shows to stream this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-seven-best-shows-to-stream-this-week",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "ZHU",
+      "clue": "Women's world No 2 __ Jiner, who beat Bodhana 3-1 in the blitz final",
+      "topic": "sports",
+      "source": {
+        "title": "World Blitz chess organisers admit mistake in 11-year-old Sivanandan’s groundbreaking final",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/womens-world-blitz-chess-organisers-admit-mistake-11-year-old-bodhana-sivanandan-groundbreaking-final",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "AVALANCHE",
+      "clue": "Deadly snow slide that buried homes in Kashmir's Gurez valley",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Heavy snow hampers rescue efforts after deadly Kashmir avalanche",
+        "url": "https://www.theguardian.com/world/2027/jan/01/heavy-snow-hampers-rescue-efforts-after-deadly-kashmir-avalanche",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "CHER",
+      "clue": "Pop icon promising fans The Memoir, Part Two in April",
+      "topic": "entertainment",
+      "source": {
+        "title": "Books to look out for in 2027 – nonfiction",
+        "url": "https://www.theguardian.com/culture/2027/jan/01/books-to-look-out-for-in-2027-nonfiction",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "TUXEDO",
+      "clue": "Blue garment Farage wore at his St Osyth Priory wedding",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Nigel Farage marries partner Laure Ferrari with Reform ally George Cottrell as best man",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "SHERPAS"
+        },
+        {
+          "word": "5A",
+          "guess": "ZHU"
+        },
+        {
+          "word": "2D",
+          "guess": "RADUCANU"
+        },
+        {
+          "word": "6A",
+          "guess": "AVALANCHE"
+        },
+        {
+          "word": "4A",
+          "guess": "LAURIE"
+        },
+        {
+          "word": "7D",
+          "guess": "CHER"
+        },
+        {
+          "word": "3D",
+          "guess": "NESTLE"
+        },
+        {
+          "word": "8A",
+          "guess": "TUXEDO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "LAURIE"
+        },
+        {
+          "word": "7D",
+          "guess": "CHER"
+        },
+        {
+          "word": "6A",
+          "guess": "AVALANCHE"
+        },
+        {
+          "word": "2D",
+          "guess": "RADUCANU"
+        },
+        {
+          "word": "5A",
+          "guess": "ZHU"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "TUXEDO"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "NESTLE"
+        },
+        {
+          "word": "6A",
+          "guess": "AVALANCHE"
+        },
+        {
+          "word": "8A",
+          "guess": "TUXEDO"
+        },
+        {
+          "word": "4A",
+          "guess": "LAURIE"
+        },
+        {
+          "word": "2D",
+          "guess": "RADUCANU"
+        },
+        {
+          "word": "5A",
+          "guess": "ZHU"
+        },
+        {
+          "word": "7D",
+          "guess": "CHER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

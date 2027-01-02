@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2027-01-01",
+  "grid": [
+    "#K###WYLE",
+    "#I#F####I",
+    "REFORM##S",
+    "#F#S#A##E",
+    "CENTURION",
+    "#R#E#E##K",
+    "###R#S##O",
+    "#####C##T",
+    "##QATAR##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "KIEFER",
+      "clue": "Actor charged with three misdemeanors after an alleged assault in Los Angeles.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
+        "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "WYLE",
+      "clue": "Star returning to the Pittsburgh emergency department after a motorcycle sabbatical.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Pitt to The Wanted Man: the seven best shows to stream this week",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-seven-best-shows-to-stream-this-week",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "EISENKOT",
+      "clue": "Surname of the new Israeli prime minister who spoke with Donald Trump.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
+        "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "FOSTER",
+      "clue": "Surname of Gemma, the fictional British GP in Mike Bartlett's drama series.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Doctor Foster review – a weirdly soothing overdose of stupidity and sex",
+        "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/doctor-foster-review-a-weirdly-soothing-overdose-of-stupidity-and-sex",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "REFORM",
+      "clue": "Political party that received a £72m donation from two crypto billionaires.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
+        "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "MARESCA",
+      "clue": "Manchester City's Italian head coach weighing up a late goalkeeper decision.",
+      "topic": "sports",
+      "source": {
+        "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
+        "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "CENTURION",
+      "clue": "South African venue where England suffered a comfortable defeat in a gruelling match.",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson says ‘there’s a lot more thought’ under new England regime",
+        "url": "https://www.theguardian.com/sport/2027/jan/01/gus-atkinson-england-cricket-mccullum-fleming",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "QATAR",
+      "clue": "Country where Mamelodi Sundowns played in the Intercontinental Cup final.",
+      "topic": "sports",
+      "source": {
+        "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+        "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+        "published_date": "2027-01-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "7A",
+          "guess": "CENTURION"
+        },
+        {
+          "word": "5A",
+          "guess": "REFORM"
+        },
+        {
+          "word": "1D",
+          "guess": "KIEFER"
+        },
+        {
+          "word": "4D",
+          "guess": "FOSTER"
+        },
+        {
+          "word": "8A",
+          "guess": "QATAR"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "FOSTER"
+        },
+        {
+          "word": "1D",
+          "guess": "KIEFER"
+        },
+        {
+          "word": "5A",
+          "guess": "REFORM"
+        },
+        {
+          "word": "6D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "2A",
+          "guess": "WYLE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "EISENKOT"
+        },
+        {
+          "word": "5A",
+          "guess": "REFORM"
+        },
+        {
+          "word": "1D",
+          "guess": "KIEFER"
+        },
+        {
+          "word": "4D",
+          "guess": "FOSTER"
+        },
+        {
+          "word": "6D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "7A",
+          "guess": "CENTURION"
+        },
+        {
+          "word": "2A",
+          "guess": "WYLE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

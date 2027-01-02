@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "lessons_only-2026-12-22",
+  "news_date": "2026-12-22",
+  "grid": [
+    "##GOTHAM#",
+    "#####E###",
+    "S##L#N#S#",
+    "T#BURROWS",
+    "A##Q#I#E#",
+    "R##U#K#D#",
+    "CORENSWET",
+    "#####E#N#",
+    "GORMAN###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "GOTHAM",
+      "clue": "NWSL side that Sam Kerr rejoined after spending six months playing in the United States.",
+      "topic": "sports",
+      "source": {
+        "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
+        "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "HENRIKSEN",
+      "clue": "Late actor and Aliens star remembered fondly by James Cameron and Ben Stiller.",
+      "topic": "entertainment",
+      "source": {
+        "title": "James Cameron, Ben Stiller and more pay tribute to Lance Henriksen: ‘He always inspired me’",
+        "url": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "STARC",
+      "clue": "Injured paceman whose absence forced changes alongside sidelined teammates Cummins and Hazlewood.",
+      "topic": "sports",
+      "source": {
+        "title": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "LUQUE",
+      "clue": "Leopoldo, the neurosurgeon sentenced to ten years over an Argentine football hero's death.",
+      "topic": "sports",
+      "source": {
+        "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death ",
+        "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "SWEDEN",
+      "clue": "European country with the EU's highest post-Brexit residency rejection rate for Britons.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
+        "url": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "BURROWS",
+      "clue": "Surname of the party leader who accepted all recommendations from an abuse investigation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "No evidence UUP was aware of Jeffrey Donaldson’s child sexual abuse, internal investigation finds",
+        "url": "https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CORENSWET",
+      "clue": "Star of the football drama Mr Irrelevant who plays John Tuggle.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Mr Irrelevant review – David Corenswet sports drama has heft and heart",
+        "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "GORMAN",
+      "clue": "Actor who portrays the chin-jutting baddie in Open World.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GOTHAM"
+        },
+        {
+          "word": "3D",
+          "guess": "STARC"
+        },
+        {
+          "word": "2D",
+          "guess": "HENRIKSEN"
+        },
+        {
+          "word": "4D",
+          "guess": "LUQUE"
+        },
+        {
+          "word": "5D",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "7A",
+          "guess": "CORENSWET"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "2D",
+          "guess": "HENRIKSEN"
+        },
+        {
+          "word": "1A",
+          "guess": "GOTHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "CORENSWET"
+        },
+        {
+          "word": "8A",
+          "guess": "GORMAN"
+        },
+        {
+          "word": "4D",
+          "guess": "LUQUE"
+        },
+        {
+          "word": "3D",
+          "guess": "STARC"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HENRIKSEN"
+        },
+        {
+          "word": "5D",
+          "guess": "SWEDEN"
+        },
+        {
+          "word": "1A",
+          "guess": "GOTHAM"
+        },
+        {
+          "word": "6A",
+          "guess": "BURROWS"
+        },
+        {
+          "word": "7A",
+          "guess": "CORENSWET"
+        },
+        {
+          "word": "3D",
+          "guess": "STARC"
+        },
+        {
+          "word": "4D",
+          "guess": "LUQUE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

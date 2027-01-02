@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#####W##H",
+    "#F#ROOT#O",
+    "#U###M##C",
+    "#ROSEBANK",
+    "#P#O#A##N",
+    "CHOW#T##E",
+    "#Y#E####Y",
+    "###T#####",
+    "##BOXING#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "WOMBAT",
+      "clue": "Baby ___ preserved as a 'wet specimen' in 1924 by Colin MacKenzie",
+      "topic": "entertainment",
+      "source": {
+        "title": "A book bound in human skin and a dog that convicted a killer: tell us about Australia’s strangest museum exhibits",
+        "url": "https://www.theguardian.com/culture/2026/dec/30/a-book-bound-in-human-skin-and-a-dog-that-convicted-a-killer-tell-us-about-australias-strangest-museum-exhibits",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "HOCKNEY",
+      "clue": "He advised 'enjoy and paint what you love', viewers heard",
+      "topic": "entertainment",
+      "source": {
+        "title": "Low-budget vagina! Richard E Grant’s gaffe! It’s the most jaw-dropping TV moments of 2026",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/best-shocking-tv-moments-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "FURPHY",
+      "clue": "Literary award won by Kailum Graves with a $15,000 prize",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "ROOT",
+      "clue": "Joe ___, who called Harry Brook a genius after England's Test defeat",
+      "topic": "sports",
+      "source": {
+        "title": "‘We’re better than that’: Stephen Fleming ‘annoyed’ by England’s batting in Test defeat",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/were-better-than-that-stephen-fleming-annoyed-by-englands-batting-in-test-defeat",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "ROSEBANK",
+      "clue": "UK's biggest undeveloped oilfield, decision on it looms",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK determined to ‘break link’ with fossil fuels, energy minister says as Rosebank decision looms",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/29/uk-must-break-rosebank-oilfield-reliance-on-fossil-fuels-says-energy-minister",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "SOWETO",
+      "clue": "Township visited on Prue and Sandi's South African Adventure",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Rhys Ifans and Laura Linney star in a deeply touching Parkinson’s story",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CHOW",
+      "clue": "Breed of the pope's white puppy Max",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Vatican publishes photos of new papal puppy Max",
+        "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "BOXING",
+      "clue": "Day of the Melbourne Test that left players and fans sweating",
+      "topic": "sports",
+      "source": {
+        "title": "Play allowed to continue despite temperatures soaring above 40C at MCG ",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/play-allowed-to-continue-despite-temperatures-soaring-above-40c-at-mcg",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "5A",
+          "guess": "ROSEBANK"
+        },
+        {
+          "word": "8A",
+          "guess": "FOURTH"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": "WOMBAT"
+        },
+        {
+          "word": "6D",
+          "guess": "SOWETO"
+        },
+        {
+          "word": "2D",
+          "guess": "HOCKNEY"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WOMBAT"
+        },
+        {
+          "word": "5A",
+          "guess": "ROSEBANK"
+        },
+        {
+          "word": "6D",
+          "guess": "SOWETO"
+        },
+        {
+          "word": "2D",
+          "guess": "HOCKNEY"
+        },
+        {
+          "word": "4A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "8A",
+          "guess": "MONDAY"
+        },
+        {
+          "word": "7A",
+          "guess": "CHOW"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "FURPHY"
+        },
+        {
+          "word": "7A",
+          "guess": "CHOW"
+        },
+        {
+          "word": "5A",
+          "guess": "ROSEBANK"
+        },
+        {
+          "word": "1D",
+          "guess": "WOMBAT"
+        },
+        {
+          "word": "4A",
+          "guess": "ROOT"
+        },
+        {
+          "word": "8A",
+          "guess": "DAYONE"
+        },
+        {
+          "word": "6D",
+          "guess": "SOWETO"
+        },
+        {
+          "word": "2D",
+          "guess": "JACKSON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-26",
+  "grid": [
+    "#A##J####",
+    "#R#LUDWIG",
+    "#B##M####",
+    "#ELBA####",
+    "#L##N###P",
+    "#O##J#R#H",
+    "#ANTINORI",
+    "######O#L",
+    "#FOREST#P"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "ARBELOA",
+      "clue": "Under-fire manager enduring a miserable nine-game winless run at Fulham.",
+      "topic": "sports",
+      "source": {
+        "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+        "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "JUMANJI",
+      "clue": "Film franchise featuring a fifth and allegedly final body-swapping instalment.",
+      "topic": "entertainment",
+      "source": {
+        "title": "From Jumanji to The Traitors: your complete entertainment guide to the week ahead",
+        "url": "https://www.theguardian.com/culture/2026/dec/26/jumanji-making-wallace-hokusai-gromit-your-complete-entertainment-guide-to-the-week-ahead",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "LUDWIG",
+      "clue": "BBC comedy-drama about a puzzle-book author solving crimes.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ludwig Christmas special review – not even David Suchet can save this weak, will-this-do festive aside",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/ludwig-christmas-special-review-not-even-david-suchet-can-save-it",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "ELBA",
+      "clue": "Actor who presents an hour-long documentary about the King's Trust.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Trust review – longtime friends Idris Elba and King Charles have brilliant chemistry",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-trust-review-netflix-idris-elba-king-charles-brilliant-chemistry",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "PHILP",
+      "clue": "Shadow home secretary who took a fishing boat near a French warship.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "ROOT",
+      "clue": "England captain who fell on a metal boundary stake at SuperSport Park.",
+      "topic": "sports",
+      "source": {
+        "title": "Ground staff remove boundary stakes after injury to England captain Joe Root",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/ground-staff-remove-boundary-stakes-injury-england-captain-joe-root-south-africa-cricket-second-test",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ANTINORI",
+      "clue": "Tuscan wine estate targeted in a massive 30,000-bottle distribution warehouse theft.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+        "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "FOREST",
+      "clue": "Nottingham club facing a crucial clash against Manchester United.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino ",
+        "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "3A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "8A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "1D",
+          "guess": "ARBELOA"
+        },
+        {
+          "word": "4A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "2D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "ANTINORI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "2D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "3A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "6D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "8A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "7A",
+          "guess": "ANTINORI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "8A",
+          "guess": "FOREST"
+        },
+        {
+          "word": "7A",
+          "guess": "ANTINORI"
+        },
+        {
+          "word": "6D",
+          "guess": "ROOT"
+        },
+        {
+          "word": "5D",
+          "guess": "CHRIS"
+        },
+        {
+          "word": "4A",
+          "guess": "ELBA"
+        },
+        {
+          "word": "2D",
+          "guess": "JUMANJI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

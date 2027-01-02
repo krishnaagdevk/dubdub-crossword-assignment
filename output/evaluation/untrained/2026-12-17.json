@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2026-12-17",
+  "news_date": "2026-12-17",
+  "grid": [
+    "#P#######",
+    "#I##W###B",
+    "#NUSA#F#U",
+    "#T##R#R#S",
+    "GOLDSMITH",
+    "A###H#E##",
+    "B##WILDE#",
+    "L###P#E##",
+    "E###S#L##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PINTO",
+      "clue": "Actress starring in the Unaccustomed Earth adaptation",
+      "topic": "entertainment",
+      "source": {
+        "title": "Unaccustomed Earth review – it’s oddly radical to see Indian women swear, have sex and smoke on TV",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/unaccustomed-earth-review-jhumpa-lahiri-adaptation-indian-american-massachusetts-netflix",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "WARSHIPS",
+      "clue": "Historic naval craft burned to ashes on a Ukrainian river island.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships ",
+        "url": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "BUSH",
+      "clue": "US president who learned of Iraq strikes while talking to Mexico's leader.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "NUSA",
+      "clue": "Norwegian winger whom Arsenal tried to sign from RB Leipzig",
+      "topic": "sports",
+      "source": {
+        "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+        "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "FRIEDEL",
+      "clue": "Newly appointed sporting director aiming for a long tenure at Shrewsbury.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+        "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "GOLDSMITH",
+      "clue": "British concert promoter who helped create Live Aid",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
+        "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "GABLE",
+      "clue": "Golden age Hollywood star whose likeness was licensed for an AI microdrama.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "WILDE",
+      "clue": "Director whose film The Invite received Golden Globe nods",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "NUSA"
+        },
+        {
+          "word": "6D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "5D",
+          "guess": "FRIEDEL"
+        },
+        {
+          "word": "3D",
+          "guess": "BUSH"
+        },
+        {
+          "word": "6A",
+          "guess": "GOLDSMITH"
+        },
+        {
+          "word": "7A",
+          "guess": "WILDE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "WARSHIPS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "GOLDSMITH"
+        },
+        {
+          "word": "1D",
+          "guess": "PINTO"
+        },
+        {
+          "word": "3D",
+          "guess": "BUSH"
+        },
+        {
+          "word": "4A",
+          "guess": "NUSA"
+        },
+        {
+          "word": "6D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "7A",
+          "guess": "WILDE"
+        },
+        {
+          "word": "2D",
+          "guess": "WARSHIPS"
+        },
+        {
+          "word": "5D",
+          "guess": "FRIEDEL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "BUSH"
+        },
+        {
+          "word": "4A",
+          "guess": "NUSA"
+        },
+        {
+          "word": "2D",
+          "guess": "WARSHIPS"
+        },
+        {
+          "word": "6A",
+          "guess": "GOLDSMITH"
+        },
+        {
+          "word": "7A",
+          "guess": "WILDE"
+        },
+        {
+          "word": "6D",
+          "guess": "GABLE"
+        },
+        {
+          "word": "5D",
+          "guess": "FRIEDEL"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

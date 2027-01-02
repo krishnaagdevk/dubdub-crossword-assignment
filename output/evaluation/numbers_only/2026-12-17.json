@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "numbers_only-2026-12-17",
+  "news_date": "2026-12-17",
+  "grid": [
+    "#########",
+    "##THAMES#",
+    "##E##U###",
+    "GOLDSMITH",
+    "R#E##B###",
+    "O#SIMAKAN",
+    "Z#A##I##U",
+    "N#T#####S",
+    "Y##UTOPIA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "THAMES",
+      "clue": "Struggling British water utility facing heavy debt and public takeover talks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Burnham to offer free travel for teenagers and bring England’s buses under public control",
+        "url": "https://www.theguardian.com/politics/2026/dec/17/price-cap-long-distance-train-fares-burnham-10-year-plan",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "TELESAT",
+      "clue": "Satellite company whose CEO had an undisclosed friendship with Canada's leader.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO ",
+        "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "MUMBAI",
+      "clue": "City setting for a dramatic high-rise opening scene in a Netflix adaptation.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Unaccustomed Earth review – it’s oddly radical to see Indian women swear, have sex and smoke on TV",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/unaccustomed-earth-review-jhumpa-lahiri-adaptation-indian-american-massachusetts-netflix",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "GOLDSMITH",
+      "clue": "Legendary British concert promoter who helped stage Live Aid.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Harvey Goldsmith, concert promoter behind Live Aid and hundreds of major events, dies aged 80",
+        "url": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "GROZNY",
+      "clue": "City where Russian military campaigns faced stalled advances and severe losses.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+        "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "SIMAKAN",
+      "clue": "Al-Nassr centre-back targeted by Manchester United for defensive pace.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+        "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "NUSA",
+      "clue": "Norwegian winger whom RB Leipzig stated will not join Arsenal in January.",
+      "topic": "sports",
+      "source": {
+        "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+        "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "UTOPIA",
+      "clue": "Previous television work by screenwriter Dennis Kelly mentioned alongside a 2026 prison drama.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The 50 best TV shows of 2026: No 3 – Waiting for the Out ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/17/the-50-best-tv-shows-of-2026-no-3-waiting-for-the-out",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "GOLDSMITH"
+        },
+        {
+          "word": "1D",
+          "guess": "TELESAT"
+        },
+        {
+          "word": "4A",
+          "guess": "SIMAKAN"
+        },
+        {
+          "word": "5D",
+          "guess": "NUSA"
+        },
+        {
+          "word": "3D",
+          "guess": "GROZNY"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TELESAT"
+        },
+        {
+          "word": "4A",
+          "guess": "SIMAKAN"
+        },
+        {
+          "word": "3A",
+          "guess": "GOLDSMITH"
+        },
+        {
+          "word": "5D",
+          "guess": "NUSA"
+        },
+        {
+          "word": "2D",
+          "guess": "MUMBAI"
+        },
+        {
+          "word": "6A",
+          "guess": "UTOPIA"
+        },
+        {
+          "word": "3D",
+          "guess": "GROZNY"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "THAMES"
+        },
+        {
+          "word": "1D",
+          "guess": "TELESAT"
+        },
+        {
+          "word": "3A",
+          "guess": "GOLDSMITH"
+        },
+        {
+          "word": "5D",
+          "guess": "NUSA"
+        },
+        {
+          "word": "3D",
+          "guess": "GROZNY"
+        },
+        {
+          "word": "4A",
+          "guess": "SIMAKAN"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "UTOPIA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

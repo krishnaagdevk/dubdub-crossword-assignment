@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "lessons_only-2026-12-17",
+  "news_date": "2026-12-17",
+  "grid": [
+    "PALLISTER",
+    "######A##",
+    "PATTINSON",
+    "U#E#N#M#U",
+    "T#L#V#A#S",
+    "I#E#I#N#A",
+    "N#S#T#I##",
+    "#MATETA##",
+    "##T######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "PALLISTER",
+      "clue": "Australian swimmer who won 12 major championship gold medals this year.",
+      "topic": "sports",
+      "source": {
+        "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
+        "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "TASMANIA",
+      "clue": "Australian state that recorded the highest jobless rate of 5.4% in recent ABS data.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses ",
+        "url": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "PATTINSON",
+      "clue": "Surname of the actor announced in November as the seventh cinematic James Bond.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Robert Pattinson will be a ‘rock star James Bond’, says director Denis Villeneuve",
+        "url": "https://www.theguardian.com/film/2026/dec/17/robert-pattinson-rock-star-james-bond-director-denis-villeneuve",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "PUTIN",
+      "clue": "Russian leader who spoke with Tony Blair in December 1999 regarding Chechen conflict.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+        "url": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "TELESAT",
+      "clue": "Ottawa-based satellite company whose CEO had an undisclosed friendship with Mark Carney.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO ",
+        "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "INVITE",
+      "clue": "Project that taught a director the true value of working under tight financial limits.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Four people in a room was not an easy sell’: Olivia Wilde on The Invite, the Guardian’s No 2 film of 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/17/four-people-in-a-room-was-not-an-easy-sell-olivia-wilde-on-the-invite-the-guardians-no-2-film-of-2026",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "NUSA",
+      "clue": "RB Leipzig winger whom Arsenal tried to sign during the January transfer window.",
+      "topic": "sports",
+      "source": {
+        "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+        "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+        "published_date": "2026-12-17"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "MATETA",
+      "clue": "Frenchman who scored twice against Manchester United before his club blocked a move.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
+        "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
+        "published_date": "2026-12-17"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PALLISTER"
+        },
+        {
+          "word": "3A",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "6D",
+          "guess": "NUSA"
+        },
+        {
+          "word": "3D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "4D",
+          "guess": "TELESAT"
+        },
+        {
+          "word": "7A",
+          "guess": "MATETA"
+        },
+        {
+          "word": "5D",
+          "guess": "INVITE"
+        },
+        {
+          "word": "2D",
+          "guess": "TASMANIA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "3D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "6D",
+          "guess": "NUSA"
+        },
+        {
+          "word": "4D",
+          "guess": "TELESAT"
+        },
+        {
+          "word": "5D",
+          "guess": "INVITE"
+        },
+        {
+          "word": "1A",
+          "guess": "PALLISTER"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "TASMANIA"
+        },
+        {
+          "word": "3A",
+          "guess": "PATTINSON"
+        },
+        {
+          "word": "3D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "1A",
+          "guess": "PALLISTER"
+        },
+        {
+          "word": "4D",
+          "guess": "TELESAT"
+        },
+        {
+          "word": "6D",
+          "guess": "NUSA"
+        },
+        {
+          "word": "5D",
+          "guess": "INVITE"
+        },
+        {
+          "word": "7A",
+          "guess": "MATETA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

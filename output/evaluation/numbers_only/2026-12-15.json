@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "numbers_only-2026-12-15",
+  "news_date": "2026-12-15",
+  "grid": [
+    "#PONG####",
+    "#A###F##D",
+    "#L###E##E",
+    "#A#H#E##M",
+    "ACCENTURE",
+    "#E#T####N",
+    "##LAPID#T",
+    "########I",
+    "##CATANIA"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "PONG",
+      "clue": "Classic 1972 arcade game that distracted an advanced AI system.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Even AI agents get distracted by video games, study finds",
+        "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "PALACE",
+      "clue": "Premier League football club facing a hectic schedule and relegation battle.",
+      "topic": "sports",
+      "source": {
+        "title": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
+        "url": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "FEET",
+      "clue": "Body parts that Dionne Warwick said were getting tired",
+      "topic": "entertainment",
+      "source": {
+        "title": "Dionne Warwick, 86, announces retirement from performing: ‘My feet are getting a little tired’",
+        "url": "https://www.theguardian.com/music/2026/dec/15/dionne-warwick-announces-retirement-from-performing",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "DEMENTIA",
+      "clue": "Progressive brain condition featured in Mike Leigh's film Tender Loving Care",
+      "topic": "entertainment",
+      "source": {
+        "title": "Best movies of 2026 in the US: No 4 – Tender Loving Care",
+        "url": "https://www.theguardian.com/film/2026/dec/15/best-movies-of-2026-in-the-us-no-4-tender-loving-care",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "HETA",
+      "clue": "Australian darts player who edged past Anton Ostlund",
+      "topic": "sports",
+      "source": {
+        "title": "Hunt stuns Clayton and Searle edges out Sykes on day of PDC World Darts drama",
+        "url": "https://www.theguardian.com/sport/2026/dec/15/pdc-world-darts-ryan-searle-tom-sykes-jonny-clayton-archie-self",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ACCENTURE",
+      "clue": "Consulting firm that faced government demands over missed online referral targets.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "NHS England demands recovery plan from outsourcer Accenture after targets missed",
+        "url": "https://www.theguardian.com/accenture/2026/dec/15/nhs-england-demands-recovery-plan-outsourcer-accenture-targets-missed",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "LAPID",
+      "clue": "Israel's new foreign minister promising to crack down on settler violence.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "New Israeli foreign minister promises to crack down on settler violence",
+        "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+        "published_date": "2026-12-15"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "CATANIA",
+      "clue": "Sicilian airport destination served by holiday flights from northern Italy.",
+      "topic": "current_affairs",
+      "source": {
+        "title": " Sicilian politician charters plane to fly northern Italy workers home for Christmas",
+        "url": "https://www.theguardian.com/world/2026/dec/15/sicilian-politician-charters-plane-to-fly-northern-italy-workers-home-for-christmas",
+        "published_date": "2026-12-15"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "FEET"
+        },
+        {
+          "word": "5A",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "4D",
+          "guess": "HETA"
+        },
+        {
+          "word": "1D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "1A",
+          "guess": "PONG"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "FEET"
+        },
+        {
+          "word": "5A",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "3D",
+          "guess": "DEMENTIA"
+        },
+        {
+          "word": "1A",
+          "guess": "PONG"
+        },
+        {
+          "word": "7A",
+          "guess": "CATANIA"
+        },
+        {
+          "word": "4D",
+          "guess": "HETA"
+        },
+        {
+          "word": "1D",
+          "guess": "PALACE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PONG"
+        },
+        {
+          "word": "5A",
+          "guess": "ACCENTURE"
+        },
+        {
+          "word": "2D",
+          "guess": "FEET"
+        },
+        {
+          "word": "6A",
+          "guess": "LAPID"
+        },
+        {
+          "word": "7A",
+          "guess": "CATANIA"
+        },
+        {
+          "word": "4D",
+          "guess": "HETA"
+        },
+        {
+          "word": "3D",
+          "guess": "DEMENTIA"
+        },
+        {
+          "word": "1D",
+          "guess": "PALACE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

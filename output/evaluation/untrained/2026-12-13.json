@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "untrained-2026-12-13",
+  "news_date": "2026-12-13",
+  "grid": [
+    "#FEUD####",
+    "####E#T#B",
+    "NETANYAHU",
+    "####C#T#R",
+    "#JOSHUA#N",
+    "##N#####H",
+    "##D#####A",
+    "#KANE###M",
+    "##S######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "FEUD",
+      "clue": "Bitter dispute between surviving comedy troupe members.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Lost our sense of humour’: Michael Palin laments feud between Monty Python co-stars",
+        "url": "https://www.theguardian.com/culture/2026/dec/13/michael-palin-laments-feud-between-monty-python-co-stars-eric-idle-john-cleese",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DENCH",
+      "clue": "British actress who keeps a living tribute named Peter Bowles.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘It’s an invitation to pleasure’: Sam Green on his live documentary Trees",
+        "url": "https://www.theguardian.com/film/2026/dec/13/sam-green-on-his-live-documentary-trees",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "TATA",
+      "clue": "Indian consultancy that took over the teachers' pension scheme.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘I feel such despair’: public sector pensions stopped without warning amid admin chaos",
+        "url": "https://www.theguardian.com/politics/2026/dec/13/civil-service-teachers-pensions-schemes-admin-income-capita",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "BURNHAM",
+      "clue": "Politician urged by NGOs to stop the arms race of billionaire donations.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Stop UK democracy becoming ‘arms race between billionaires’, NGOs tell Burnham",
+        "url": "https://www.theguardian.com/politics/2026/dec/13/stop-uk-democracy-arms-race-between-billionaires-andy-burnham-elections-bill",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "NETANYAHU",
+      "clue": "Israeli leader who applauded a right-wing anti-government protest.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest ",
+        "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "JOSHUA",
+      "clue": "Heavyweight boxer who beat Tyson Fury and honored his late friends.",
+      "topic": "sports",
+      "source": {
+        "title": "‘My brothers’: Emotional Joshua honours late friends with victory over Fury",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/anthony-joshua-honours-late-friends-victory-over-tyson-fury-boxing",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "ONDAS",
+      "clue": "Technology firm that signed a controversial partnership with Aston Martin.",
+      "topic": "sports",
+      "source": {
+        "title": "Aston Martin F1 staff quit over deal with Israeli military drone maker Ondas",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/aston-martin-f1-staff-quit-israeli-military-drone-maker-ondas",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "KANE",
+      "clue": "England striker who won BBC Sports Personality of the Year for 2026.",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Kane named BBC Sports Personality of the Year 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/harry-kane-named-bbc-sports-personality-of-the-year-2026-spoty",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "JOSHUA"
+        },
+        {
+          "word": "8A",
+          "guess": "KANE"
+        },
+        {
+          "word": "7D",
+          "guess": "ONDAS"
+        },
+        {
+          "word": "5A",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "1A",
+          "guess": "FEUD"
+        },
+        {
+          "word": "3D",
+          "guess": "TATA"
+        },
+        {
+          "word": "2D",
+          "guess": "DENCH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "KANE"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5A",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "6A",
+          "guess": "JOSHUA"
+        },
+        {
+          "word": "7D",
+          "guess": "ONDAS"
+        },
+        {
+          "word": "2D",
+          "guess": "DENCH"
+        },
+        {
+          "word": "1A",
+          "guess": "FEUD"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "KANE"
+        },
+        {
+          "word": "6A",
+          "guess": "JOSHUA"
+        },
+        {
+          "word": "3D",
+          "guess": "TATA"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5A",
+          "guess": "NETANYAHU"
+        },
+        {
+          "word": "7D",
+          "guess": "ONDAS"
+        },
+        {
+          "word": "1A",
+          "guess": "FEUD"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "lessons_only-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "#K#####E#",
+    "SERBIA#M#",
+    "#R#I#A#E#",
+    "#C#S#R#R#",
+    "SHCHEDRYK",
+    "A##O#M##E",
+    "W##P#A##R",
+    "E####N##R",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "KERCH",
+      "clue": "Strait-crossing bridge linked to mainland Russia that was struck by Ukraine.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+        "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "EMERY",
+      "clue": "Basque boss who experienced a mix of anger and delight during a clash at Chelsea.",
+      "topic": "sports",
+      "source": {
+        "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "SERBIA",
+      "clue": "Balkan country where EU investigators arrived to probe deadly factory explosions.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+        "url": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "BISHOP",
+      "clue": "Fictional android character played by Lance Henriksen in the 1986 film Aliens.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lance Henriksen, actor who starred in Aliens, Millennium and The Terminator, dies aged 86",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/lance-henriksen-dies-actor-aliens-terminator-dead-aged-86",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "AARDMAN",
+      "clue": "Stop-motion studio celebrated in a BBC programme marking its 50-year story.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: a lovely time celebrating Aardman’s wonderful characters ",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/tv-tonight-a-lovely-time-celebrating-aardmans-wonderful-characters",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SHCHEDRYK",
+      "clue": "Ukraine’s most celebrated Christmas carol that inspired a new opera house ballet.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "In Kyiv, the show goes on: Ukrainian ballet offers hope on Christmas Eve",
+        "url": "https://www.theguardian.com/world/2026/dec/21/shchedryk-ballet-kyiv-ukraine-hope-strength",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "SAWE",
+      "clue": "Kenyan runner who became the first to run an official marathon under two hours.",
+      "topic": "sports",
+      "source": {
+        "title": "My sporting moment of the year took place on the streets of London",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/sabastian-sawe-conquered-two-hour-barrier-london-marathon-sport-2026-highlight",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "KERR",
+      "clue": "Star Australia forward whom Chelsea are exploring re-signing from Gotham FC.",
+      "topic": "sports",
+      "source": {
+        "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KERCH"
+        },
+        {
+          "word": "3A",
+          "guess": "SERBIA"
+        },
+        {
+          "word": "7D",
+          "guess": "KERR"
+        },
+        {
+          "word": "6D",
+          "guess": "SAWE"
+        },
+        {
+          "word": "4D",
+          "guess": "BISHOP"
+        },
+        {
+          "word": "2D",
+          "guess": "EMERY"
+        },
+        {
+          "word": "5D",
+          "guess": "AARDMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "SHCHEDRYK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KERCH"
+        },
+        {
+          "word": "3A",
+          "guess": "SERBIA"
+        },
+        {
+          "word": "4D",
+          "guess": "BISHOP"
+        },
+        {
+          "word": "5D",
+          "guess": "AARDMAN"
+        },
+        {
+          "word": "6A",
+          "guess": "SHCHEDRYK"
+        },
+        {
+          "word": "7D",
+          "guess": "KERR"
+        },
+        {
+          "word": "2D",
+          "guess": "EMERY"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "KERCH"
+        },
+        {
+          "word": "3A",
+          "guess": "SERBIA"
+        },
+        {
+          "word": "4D",
+          "guess": "BISHOP"
+        },
+        {
+          "word": "6A",
+          "guess": "SHCHEDRYK"
+        },
+        {
+          "word": "5D",
+          "guess": "AARDMAN"
+        },
+        {
+          "word": "7D",
+          "guess": "KERR"
+        },
+        {
+          "word": "2D",
+          "guess": "EMERY"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

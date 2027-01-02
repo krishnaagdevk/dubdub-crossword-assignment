@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "numbers_only-2026-12-13",
+  "news_date": "2026-12-13",
+  "grid": [
+    "#########",
+    "#RIVAL#K#",
+    "B####O#A#",
+    "U####B#N#",
+    "R#CABBIE#",
+    "N#A##Y###",
+    "HARDLINER",
+    "A#S##S##O",
+    "M#E##T##W"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "RIVAL",
+      "clue": "A competitor Europe hopes to build against SpaceX's satellite network.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Can Europe create a rival to Elon Musk’s Starlink?",
+        "url": "https://www.theguardian.com/business/2026/dec/13/can-europe-create-satellite-rival-to-elon-musk-starlink",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "LOBBYIST",
+      "clue": "The corporate profession of Alex, who travels to Finland after his sister's death.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Last to Disappear review – blockbuster Scandi crime dramas are back!",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/13/the-last-to-disappear-review-scandi-crime-drama-itv",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "KANE",
+      "clue": "Striker who won the BBC Sports Personality of the Year for 2026.",
+      "topic": "sports",
+      "source": {
+        "title": "Harry Kane named BBC Sports Personality of the Year 2026",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/harry-kane-named-bbc-sports-personality-of-the-year-2026-spoty",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "BURNHAM",
+      "clue": "Greater Manchester mayor who discussed a football regulator in a meeting.",
+      "topic": "sports",
+      "source": {
+        "title": "Burnham discussed football regulator with Man City executives at 2023 meeting",
+        "url": "https://www.theguardian.com/football/2026/dec/13/andy-burnham-discussed-football-regulator-manchester-city-executives-2023-meeting",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "CABBIE",
+      "clue": "A yellow-cab driver occupation method actor De Niro famously tried out.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Saturday Night Live: Robert De Niro returns and Mick Jagger cameos in fun festive episode",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/13/saturday-night-live-robert-de-niro-host-mick-jagger-cameo",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "CARSE",
+      "clue": "Seamer in contention for an England Test recall in South Africa.",
+      "topic": "sports",
+      "source": {
+        "title": "Carse in contention for England Test recall in South Africa after Lions display",
+        "url": "https://www.theguardian.com/sport/2026/dec/13/brydon-carse-england-test-recall-south-africa-lions-cricket",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "HARDLINER",
+      "clue": "Conservative mayor of Cannes styled as an anti-woke free-market radical.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+        "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+        "published_date": "2026-12-13"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 9,
+      "answer": "ROW",
+      "clue": "A public disagreement between feuding Monty Python stars.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Lost our sense of humour’: Michael Palin laments feud between Monty Python co-stars",
+        "url": "https://www.theguardian.com/culture/2026/dec/13/michael-palin-laments-feud-between-monty-python-co-stars-eric-idle-john-cleese",
+        "published_date": "2026-12-13"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KANE"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "CARSE"
+        },
+        {
+          "word": "6A",
+          "guess": "HARDLINER"
+        },
+        {
+          "word": "7D",
+          "guess": "ROW"
+        },
+        {
+          "word": "5A",
+          "guess": "CABBIE"
+        },
+        {
+          "word": "2D",
+          "guess": "LOBBYIST"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KANE"
+        },
+        {
+          "word": "2D",
+          "guess": "LOBBYIST"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "CARSE"
+        },
+        {
+          "word": "5A",
+          "guess": "CABBIE"
+        },
+        {
+          "word": "7D",
+          "guess": "ROW"
+        },
+        {
+          "word": "6A",
+          "guess": "HARDLINER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "KANE"
+        },
+        {
+          "word": "4D",
+          "guess": "BURNHAM"
+        },
+        {
+          "word": "5D",
+          "guess": "CARSE"
+        },
+        {
+          "word": "6A",
+          "guess": "HARDLINER"
+        },
+        {
+          "word": "5A",
+          "guess": "CABBIE"
+        },
+        {
+          "word": "7D",
+          "guess": "ROW"
+        },
+        {
+          "word": "2D",
+          "guess": "LOBBYIST"
+        },
+        {
+          "word": "1A",
+          "guess": "RIVAL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

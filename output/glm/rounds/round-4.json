@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-28",
+  "grid": [
+    "WARSAW###",
+    "####L####",
+    "C###L####",
+    "U#N#E##R#",
+    "BEDINGHAM",
+    "A#I####Y#",
+    "#PATER#A#",
+    "##Y######",
+    "#MEGIDDO#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "WARSAW",
+      "clue": "Setting of a French New Wave throwback romance",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best films of 2026 … you might not have seen",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "ALLEN",
+      "clue": "Singer whose podcast seat Jordan Stephens filled for six months",
+      "topic": "entertainment",
+      "source": {
+        "title": "In bed with Michelle de Swarte and Jordan Stephens: best podcasts of the week",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/28/in-bed-with-michelle-de-swarte-and-jordan-stephens-best-podcasts-of-the-week",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "CUBA",
+      "clue": "Island hit by a US 'precision strike' ordered by Trump",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US launches ‘precision strike’ against Cuba, Trump says",
+        "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "NDIAYE",
+      "clue": "His effort featured in the goals-of-the-year roundup alongside a 75-yard golazo",
+      "topic": "sports",
+      "source": {
+        "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
+        "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "RAYA",
+      "clue": "Arsenal goalkeeper fuming after conceding an 80th-minute equaliser at Crystal Palace",
+      "topic": "sports",
+      "source": {
+        "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence ",
+        "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BEDINGHAM",
+      "clue": "South Africa batsman who scored 182 and admitted taking five minutes in the bathroom to compose himself",
+      "topic": "sports",
+      "source": {
+        "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "PATER",
+      "clue": "James, the 19-year-old Northampton full-back who starred in the Twickenham thriller",
+      "topic": "sports",
+      "source": {
+        "title": "Teenager Pater steers Northampton past Harlequins in Twickenham thriller",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/harlequins-northampton-prem-rugby-union-match-report",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "MEGIDDO",
+      "clue": "Prison lacking adequate clothing, hygiene supplies or food, per his lawyer",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+        "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "RAYA"
+        },
+        {
+          "word": "6A",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "PATER"
+        },
+        {
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4D",
+          "guess": "NDIAYE"
+        },
+        {
+          "word": "2D",
+          "guess": "ELTON"
+        },
+        {
+          "word": "8A",
+          "guess": "NEGLECT"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "2D",
+          "guess": "ALLEN"
+        },
+        {
+          "word": "1A",
+          "guess": "WARSAW"
+        },
+        {
+          "word": "5D",
+          "guess": "RAYA"
+        },
+        {
+          "word": "7A",
+          "guess": "PATER"
+        },
+        {
+          "word": "6A",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "MAXWELL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "CUBA"
+        },
+        {
+          "word": "7A",
+          "guess": "PATER"
+        },
+        {
+          "word": "5D",
+          "guess": "RAYA"
+        },
+        {
+          "word": "8A",
+          "guess": "MEGIDDO"
+        },
+        {
+          "word": "4D",
+          "guess": "NDIAYE"
+        },
+        {
+          "word": "6A",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "1A",
+          "guess": "FRANCE"
+        },
+        {
+          "word": "2D",
+          "guess": "ELTON"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
